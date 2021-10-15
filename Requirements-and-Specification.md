@@ -67,7 +67,7 @@
 
 ## 4. User Stories
 ### **User Registeration**
-**Sign Up**
+**Sign Up (sprint 2)**
 - Actors :  Guest 
 - Preconditions : 
   - Guest never signed up before
@@ -83,7 +83,7 @@
 - Acceptance Test : 
  - Email, Password saved properly for new User
 
-**Sign In**
+**Sign In (sprint 2)**
 - Actors  :  User
 - Preconditions
   - User already signed up before
@@ -143,11 +143,11 @@
   - Music play well, and Music is on “player bar”
   - Move to SongPage correctly.
 
-**Recommend music list (sprint 3)**
+**Recommend music list (sprint 4)**
 - Show Music list by recommendation order
 - When not logged in, list music by population order
 
-**Create New Song Page**
+**Create New Song Page (sprint 3)**
 - Actors : User
 - Preconditions :
   - User is logged in
@@ -167,7 +167,7 @@
   - Move to ‘Cover’ Page
 
 ### **Song**
-**Listen to Combination**
+**Listen to Combination (sprint 3)**
 - Actors : User, Guest
 - Preconditions : 
   - User searched for a particular song in the main page
@@ -181,7 +181,7 @@
 - Acceptance Test : 
   - When combination selected, it plays properly 
 
-**Make Custom Combination**
+**Make Custom Combination (sprint 3)**
 - Actors : User, Guest
 - Preconditions :
   - User searched for a particular song in the main page
@@ -198,7 +198,7 @@
   - All selected cover is included in the custom-made combination
   - If the selected combination does not exist, it should be newly added to the combination list
 
-**Select covers for each instrument or vocal**
+**Select covers for each instrument or vocal (sprint 3,4)**
 - Actor : User, Guest
 - Preconditions : 
   - User searched for a particular song in the main page
@@ -263,7 +263,7 @@
 - acceptance test :
   - User can see right Cover information clearly
 
-**Edit Cover Information (sprint 3)**
+**Edit Cover Information (sprint 4)**
 - actors : author of this Cover Page,  Admin User
 - Preconditions :
   - the author or admin user is in CoverPage and clicks the ‘info’ button.
