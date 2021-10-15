@@ -66,6 +66,110 @@
   - More beginner friendly since real-time playing is harder than pre-recording
 
 ## 4. User Stories
+**Sign Up**
+- Actors :  Guest 
+- Preconditions : 
+  - Guest never signed up before
+  - Guest clicks login button in the main page
+- Scenario : 
+  - Guest clicks sign up in sign up/sign in page
+  - Guest enters email, password
+  - Sign Up Button is activated
+  - Guest clicks Sign up Button
+- Exception : 
+  - Already signed up before -> should redirect to Sign in page
+  - Does not enter email or password-> Sign Up Button disabled
+- Acceptance Test : 
+ - Email, Password saved properly for new User
+
+**Sign In**
+- Actors  :  User
+- Preconditions
+  - User already signed up before
+  - User clicks login button in the main page
+- Scenario
+  - User clicks sign in in sign up/sign up page
+  - User enters email, password
+  - Sign In Button is activated
+  - User clicks Sign In Button
+- Exception : 
+  - Email, Password not saved in DB -> redirect to Sign Up Page
+  - Does not enter email or password-> Sign Up Button disabled
+- Acceptance Test : 
+  - User status should change to logged-in 
+
+**Create New Song Page**
+- Actors : User
+- Preconditions :
+  - User is logged in
+  - User searched for a particular song in the main page
+  - Message that no one previously created that song page shows up
+- Scenario :
+  - Click ‘Create-New-Song-Page’ button
+  - Enter Title, Singer, Genre, Youtube Reference Link, and description about that song
+  - Click ‘Confirm’ Button
+  - Move to ‘Cover’ Page
+- Exception :
+  - ‘Create-New-Song-Page’ button does not redirect to ‘Create Song’ page
+  - One or more of title, singer, genre, link, description fields are empty
+  - ‘Confirm’ button does not add new song page to existing song page lists
+- Acceptance Test : 
+  - New ‘Song Page’ instance created
+  - Move to ‘Cover’ Page
+
+**Listen to Combination**
+- Actors : User, Guest
+- Preconditions : 
+  - User searched for a particular song in the main page
+  - Some other user already created that song page 
+- Scenario : 
+  - Click ‘Get Combination’ Button to select a combination or make custom combination
+  - Click ‘Listen’ Button 
+  - ‘Global Player bar’ pops up
+- Exception :
+  - ‘Listen’ Button clicked without clicking ‘Get Combination’ Button
+- Acceptance Test : 
+  - When combination selected, it plays properly 
+
+**Make Custom Combination**
+- Actors : User, Guest
+- Preconditions :
+  - User searched for a particular song in the main page
+  - Some other user already created that song page
+- Scenario : 
+  - Click ‘+’ Button 
+  - Select an instrument type or an vocal 
+  - Click ‘Get’ Button to choose a specific cover 
+  - Repeat 1-3 until you have completed making a custom combination
+- Exception : 
+  - No instrument/vocal type is selected
+  - For each selected type, no cover is selected
+- Acceptance Test :
+  - All selected cover is included in the custom-made combination
+  - If the selected combination does not exist, it should be newly added to the combination list
+
+**Select covers for each instrument or vocal**
+- Actor : User, Guest
+- Preconditions : 
+  - User searched for a particular song in the main page
+  - Some other user already created that song page
+  - User clicked ‘+’ button 
+  - User selected specific instrument type or vocal
+- Scenario
+  - (Optional) Click Name to jump to User Profile
+  - (Optional) Click Title to jump to cover detail page
+  - (Optional) Click each tag to jump to search Result page
+  - Click ‘Get’ Button to choose a cover 
+  - ‘Selected Cover Title’ is shown next to the chosen instrument type/ vocal
+  - (Optional) Click ‘Cover Row’ and Listen to one instrument or one cover
+- Exception
+  - Clicking Name, Title, Tag does not redirect to corresponding page
+  - After clicking ‘Get’ Button, ‘Selected Cover Title’ is not shown next to chosen instrument type/vocal
+  - Clicking ‘Cover Row’ does not play the selected cover
+- Acceptance Test
+  - Every ‘jump’ works well
+  - Corresponding ‘Selected Cover Title’ is shown properly
+  - Listening to the selected cover works properly
 
 ## 5. User Interface Requirements
 
