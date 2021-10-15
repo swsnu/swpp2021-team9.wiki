@@ -69,5 +69,23 @@
 
 ## 5. User Interface Requirements
 
+### 1) Main Page
+<img width="808" alt="메인페이지" src="https://user-images.githubusercontent.com/69342392/137471232-02422395-1253-46b4-9be5-5bed30e789d3.png">
+
+### 2) Song Page
+<img width="601" alt="Song Page" src="https://user-images.githubusercontent.com/69342392/137471571-8c5d13ae-fb8e-4df9-ae1b-8b419fef4e9f.png">
+
+### 3) Cover Page
+<img width="267" alt="Cover Page" src="https://user-images.githubusercontent.com/69342392/137471652-0f4a6398-4cdc-4331-ae46-a76e7d852f4d.png">
+
+### 4) Create Cover Page (record new cover)
+<img width="595" alt="Create Cover" src="https://user-images.githubusercontent.com/69342392/137471751-ddb20604-9010-4179-8f50-7520ecaaf82c.png">
+
+### 5) Create Song Page
+<img width="652" alt="Create Song Page" src="https://user-images.githubusercontent.com/69342392/137471831-1ed31ec9-86c2-482a-aa4f-ec9528ea16a8.png">
+
+### 6) User Profile
+<img width="383" alt="User Profile" src="https://user-images.githubusercontent.com/69342392/137472007-bd4c07e7-3d33-4326-93bc-8945ea8ae2ec.png">
+
 ## Document Revision History
 - `Rev. 1.0 YYYY-MM-DD` - initial version
