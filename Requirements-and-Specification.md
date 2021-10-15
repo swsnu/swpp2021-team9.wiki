@@ -66,6 +66,7 @@
   - More beginner friendly since real-time playing is harder than pre-recording
 
 ## 4. User Stories
+### **User Registeration**
 **Sign Up**
 - Actors :  Guest 
 - Preconditions : 
@@ -98,6 +99,54 @@
 - Acceptance Test : 
   - User status should change to logged-in 
 
+
+### **Player bar**
+**Player bar to Play music (sprint 2)**
+- Actors  :  User
+- Preconditions :
+  - User selects a music
+- Scenario :
+  - When music is selected, the player bar appears at the bottom of the page.
+  - Player bar shows title, cover icons, play control buttons(paly, pause, next, previous), and likes | dislikes button.
+  - the next Button will move to the next music by recommendation order.
+- Exception :
+  - pass
+- acceptance test :
+  - Play selected music well.
+  - Check the music control button works.
+  - Check like | dislikes button works.
+
+### **Main**
+**Search Song (sprint 2)**
+- Actors : All User or Guest
+  - Preconditions: 
+  - Input search keyword in search bar
+- Scenario :
+  - When clicking the search button, listing all songs match with keywords by matching order.
+  - The end of the list, there is an “add Song” button that moves to RecordSongPage.
+- Exception :
+  - If the user is a Guest, when clicking the “add Song” button, move to the login page.
+- acceptance test :
+  - It shows all Songs that match with keywords.
+  - The song is ordered by matching order.
+
+**Listen Song (sprint 2)**
+- Actors  : All Users or Guest
+  - Preconditions :
+  - In MainPage, there are list of songs
+- Scenario :
+  - When the user clicks music, music is started and shown in the “player bar”.
+  - When the user clicks title of music, the page move to SongPage
+- Exception :
+  - pass
+- acceptance test :
+  - Music play well, and Music is on “player bar”
+  - Move to SongPage correctly.
+
+**Recommend music list (sprint 3)**
+- Show Music list by recommendation order
+- When not logged in, list music by population order
+
 **Create New Song Page**
 - Actors : User
 - Preconditions :
@@ -117,6 +166,7 @@
   - New ‘Song Page’ instance created
   - Move to ‘Cover’ Page
 
+### **Song**
 **Listen to Combination**
 - Actors : User, Guest
 - Preconditions : 
@@ -170,6 +220,81 @@
   - Every ‘jump’ works well
   - Corresponding ‘Selected Cover Title’ is shown properly
   - Listening to the selected cover works properly
+
+### **Cover**
+**Record new cover on cover combinations with RecordCoverPage (sprint 3)**
+- Actors : Player User
+- Preconditions :
+  - user should logged in
+  - user selected covers, and clicked “record’ button
+- Scenario :
+  - User plays his own play while listening to the selected cover combination or reference youtube song. Then, click the ‘Next’ button.
+  - The user fills the title, selects the instrument and genre, and adds tags.
+  - User can save this cover with ‘save’ button
+  - Move to CoverPage
+- Exception :
+  - The user does not record
+  - The user does not fill the title nor select the instrument.
+- acceptance test :
+  - The user records his or her own play, selects an instrument and fills the title of this cover. Then save a new cover in the selected song.
+
+
+**Listen to the Cover in Cover Page (sprint 3)**
+- Actors : Player Users, anonymous Users
+- Preconditions :
+  - A user clicks the title of a cover in a SongPage.
+- Scenario :
+  - On the right side of the Cover Page, the user can find a headset button. 
+  - When the user clicks this button, the user can see a music player.
+  - This music player can play cover of this Cover page
+- Exception :
+  - None
+- acceptance test :
+  - When the user clicks play button, just play the cover
+
+**Show Cover Information (sprint 3)**
+- actors : Player Users, anonymous Users
+- Preconditions :
+  - A user clicks the title of a cover in a SongPage.
+- Scenario :
+  - The user can see the genre, description, cover combination that is used for recording, and tags of this Cover.
+- Exception :
+  - None
+- acceptance test :
+  - User can see right Cover information clearly
+
+**Edit Cover Information (sprint 3)**
+- actors : author of this Cover Page,  Admin User
+- Preconditions :
+  - the author or admin user is in CoverPage and clicks the ‘info’ button.
+- Scenario :
+  - When the user clicks the 'edit’ button, the page is replaced with EditCoverPage which looks like RecordCoverPage’s second page.
+  - After edits, the user can save information with the ‘save’ button.
+- Exception :
+  - When the user clicks ‘save’ button, with black elements
+- acceptance test :
+  - After the user changes information and clicks the ‘save’ button, check whether the information is changed corectly.
+
+**Remove cover songs (sprint 3)**
+- actors : author of this Cover Page, Admin User
+- Precondition :
+  - A user is in his or her CoverPage.
+- Scenario :
+  - User clicks the ‘delete’ button to delete the cover of this CoverPage
+- Exception :
+  - Remove cover that already used by another user
+- acceptance test :
+  - Remove the cover page with its comment, its tag, its likes and so on.
+
+
+### **Profile(sprint 3,4)**
+- Listing Covers
+  - listing all covers that user made
+- Follow
+  - show following and follower counts
+  - following this profile
+- bio
+  - Show bio that user wrote
 
 ## 5. User Interface Requirements
 
