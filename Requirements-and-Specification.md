@@ -122,6 +122,7 @@
   - Selected song should be properly played.
   - Play control buttons should work.
   - The like button should work.
+
 ***In Sprint 2, a dummy recommendation list will be used. There will be no recommendation algorithm.***
 
 ### **Main Page**
