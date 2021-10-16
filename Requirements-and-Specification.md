@@ -17,10 +17,12 @@
 
 - People who are interested in creating music covers
 - People who want to find others to play music with
-- Beginners / Hobbyist musicians who want more experience of creating music
-- Professional vocalist / instrumentalists who want to share their skill and collaborate with others
 
 ### Specific
+
+- Beginners / Hobbyist musicians who want more experience of creating music
+- Professional vocalist / instrumentalists who want to share their skill and collaborate with others
+- Non-musicians who only want to listen to new and creative covers of existing songs
 
 ## 3. Competitive Landscape
 
@@ -66,235 +68,246 @@
   - More beginner friendly since real-time playing is harder than pre-recording
 
 ## 4. User Stories
-### **User Registeration**
+### **User Registration**
 **Sign Up (sprint 2)**
-- Actors :  Guest 
+- Actors : `Guest`
 - Preconditions : 
-  - Guest never signed up before
-  - Guest clicks login button in the main page
+  - In **Main page**
+  - `Guest` has never signed up before
+  - `Guest` clicks `Sign up` button
 - Scenario : 
-  - Guest clicks sign up in sign up/sign in page
-  - Guest enters email, password
-  - Sign Up Button is activated
-  - Guest clicks Sign up Button
+  - **Sign up page** is loaded
+  - `Guest` enters email and password
+  - `Sign up` Button is activated
+  - `Guest` clicks `Sign up` Button
+  - `Guest`'s email and password is saved to DB
 - Exception : 
-  - Already signed up before -> should redirect to Sign in page
-  - Does not enter email or password-> Sign Up Button disabled
+  - Does not enter email or password -> `Sign up` Button disabled
+  - Email already exists -> should redirect to **Sign in page**
 - Acceptance Test : 
- - Email, Password saved properly for new User
+ - Email and password should be saved for the new user
 
 **Sign In (sprint 2)**
-- Actors  :  User
+- Actors : `Guest`
 - Preconditions
-  - User already signed up before
-  - User clicks login button in the main page
+  - In **Main page**
+  - `Guest` has already signed up before
+  - `Guest` clicks `Sign in` button
 - Scenario
-  - User clicks sign in in sign up/sign up page
-  - User enters email, password
-  - Sign In Button is activated
-  - User clicks Sign In Button
+  - **Sign in page** is loaded
+  - `Guest` enters email and password
+  - `Sign in` Button is activated
+  - `Guest` clicks `Sign in` Button
+  - `Guest` is signed in, changing the status to `User`
 - Exception : 
-  - Email, Password not saved in DB -> redirect to Sign Up Page
-  - Does not enter email or password-> Sign Up Button disabled
+  - Does not enter email or password -> `Sign in` Button disabled
+  - Email not found in DB -> redirect to **Sign up page**
+  - Wrong password -> alert 
 - Acceptance Test : 
-  - User status should change to logged-in 
-
+  - `Guest` status should change to `User`(logged-in)
 
 ### **Player bar**
-**Player bar to Play music (sprint 2)**
-- Actors  :  User
+**Player bar plays song (sprint 2)**
+- Actors : `User`
 - Preconditions :
-  - User selects a music
+  - In **Main page**
+  - `User` selects song from the `recommendation list`
 - Scenario :
-  - When music is selected, the player bar appears at the bottom of the page.
-  - Player bar shows title, cover icons, play control buttons(paly, pause, next, previous), and likes | dislikes button.
-  - the next Button will move to the next music by recommendation order.
-- Exception :
-  - pass
-- acceptance test :
-  - Play selected music well.
-  - Check the music control button works.
-  - Check like | dislikes button works.
-
-### **Main**
-**Search Song (sprint 2)**
-- Actors : All User or Guest
-  - Preconditions: 
-  - Input search keyword in search bar
-- Scenario :
-  - When clicking the search button, listing all songs match with keywords by matching order.
-  - The end of the list, there is an “add Song” button that moves to RecordSongPage.
-- Exception :
-  - If the user is a Guest, when clicking the “add Song” button, move to the login page.
-- acceptance test :
-  - It shows all Songs that match with keywords.
-  - The song is ordered by matching order.
-
-**Listen Song (sprint 2)**
-- Actors  : All Users or Guest
-  - Preconditions :
-  - In MainPage, there are list of songs
-- Scenario :
-  - When the user clicks music, music is started and shown in the “player bar”.
-  - When the user clicks title of music, the page move to SongPage
-- Exception :
-  - pass
-- acceptance test :
-  - Music play well, and Music is on “player bar”
-  - Move to SongPage correctly.
-
-**Recommend music list (sprint 4)**
-- Show Music list by recommendation order
-- When not logged in, list music by population order
-
-**Create New Song Page (sprint 3)**
-- Actors : User
-- Preconditions :
-  - User is logged in
-  - User searched for a particular song in the main page
-  - Message that no one previously created that song page shows up
-- Scenario :
-  - Click ‘Create-New-Song-Page’ button
-  - Enter Title, Singer, Genre, Youtube Reference Link, and description about that song
-  - Click ‘Confirm’ Button
-  - Move to ‘Cover’ Page
-- Exception :
-  - ‘Create-New-Song-Page’ button does not redirect to ‘Create Song’ page
-  - One or more of title, singer, genre, link, description fields are empty
-  - ‘Confirm’ button does not add new song page to existing song page lists
-- Acceptance Test : 
-  - New ‘Song Page’ instance created
-  - Move to ‘Cover’ Page
-
-### **Song**
-**Listen to Combination (sprint 3)**
-- Actors : User, Guest
-- Preconditions : 
-  - User searched for a particular song in the main page
-  - Some other user already created that song page 
-- Scenario : 
-  - Click ‘Get Combination’ Button to select a combination or make custom combination
-  - Click ‘Listen’ Button 
-  - ‘Global Player bar’ pops up
-- Exception :
-  - ‘Listen’ Button clicked without clicking ‘Get Combination’ Button
-- Acceptance Test : 
-  - When combination selected, it plays properly 
-
-**Make Custom Combination (sprint 3)**
-- Actors : User, Guest
-- Preconditions :
-  - User searched for a particular song in the main page
-  - Some other user already created that song page
-- Scenario : 
-  - Click ‘+’ Button 
-  - Select an instrument type or an vocal 
-  - Click ‘Get’ Button to choose a specific cover 
-  - Repeat 1-3 until you have completed making a custom combination
+  - When song is selected, `Player bar` appears at bottom of the page.
+  - `Player bar` shows title, instrument icons, play control buttons(play, pause, previous/next) and like button.
+    - The `previous/next` button will play the previous/next song in the `recommendation list`.
 - Exception : 
-  - No instrument/vocal type is selected
-  - For each selected type, no cover is selected
-- Acceptance Test :
-  - All selected cover is included in the custom-made combination
-  - If the selected combination does not exist, it should be newly added to the combination list
+- Acceptance test :
+  - `Recommendation list` should be properly displayed.
+  - Selected song should be properly played.
+  - Play control buttons should work.
+  - The like button should work.
+***In Sprint 2, a dummy recommendation list will be used. There will be no recommendation algorithm.***
 
-**Select covers for each instrument or vocal (sprint 3,4)**
-- Actor : User, Guest
+### **Main Page**
+**Search Music (sprint 2)**
+- Actors : `User` or `Guest`
+- Preconditions: 
+  - In **Main page**
+  - Actor inputs search keyword in `search bar`
+  - Actor clicks `Search` button
+- Scenario :
+  - List all songs that match keywords by matching order(from most relevant).
+  - Show `Add song` button below the list, which loads **Record song page** when clicked.
+- Exception :
+  - If `Guest` clicks `Add song` button, move to **Sign in page**.
+- Acceptance test :
+  - The list should show all songs that match keywords.
+  - The songs should be ordered by matching order.
+
+**Listen Music (sprint 2)**
+- Actors  : `User` or `Guest`
+- Preconditions :
+  - In **Main page**
+  - List of songs is shown
+- Scenario :
+  - When the actor clicks `Play` button of song, it is played and shown in the `Player bar`.
+  - When the actor clicks title of song, **Song page** is loaded
+- Exception : 
+- acceptance test :
+  - When clicking `Play` button, song should be played and shown well on `Player bar`.
+  - When clicking title, **Song page** should be loaded correctly.
+
+---
+### Stories for Future Sprints
+
+**Create Song Page (Sprint 3)**
+- Actors : `User`
+- Preconditions :
+  - In **Main page**
+  - `User` searched for a song that doesn't exist 
+  - Message informs that no one has previously created that song page
+- Scenario :
+  - `User` clicks `Create new song` button.
+  - **Create song page** is loaded.
+  - `User` enters title, singer, genre, Youtube reference link, and description about the song.
+  - `User` clicks `Confirm` button.
+  - **Song page** is loaded.
+- Exception :
+  - If either title, singer, genre, link or description field is empty, disable `Confirm` button
+- Acceptance Test : 
+  - `Create new song` button should redirect to **Create song page**.
+  - New `Song page` instance should be created
+  - `Confirm` button should redirect to **Song page**.
+
+### **Song page**
+**Listen to Combination (sprint 3)**
+- Actors : `User` or `Guest`
 - Preconditions : 
-  - User searched for a particular song in the main page
-  - Some other user already created that song page
-  - User clicked ‘+’ button 
-  - User selected specific instrument type or vocal
+  - In **Main page**
+  - Actor searched for a particular song
+  - Some other user already created the **Song page**
+- Scenario : 
+  - **Song page** for that song is loaded.
+  - Clicking `Get Combination` button loads the combination into the `custom combination making area`.
+  - Clicking `Listen` Button plays the combination in `Player bar`.
+- Exception :
+  - If `Listen` button is clicked without anything loaded into the `custom combination making area`, do nothing.
+- Acceptance Test : 
+  - Correct **Song page** should be loaded.
+  - When clicking `Listen`, the combination should play properly.
+
+**Make Custom Combination (Sprint 3)**
+- Actors : `User` or `Guest`
+- Preconditions :
+  - In **Song page**
+- Scenario : 
+  - 1) Actor clicks `+` button, and list of instruments is shown.
+  - 2) Actor selects an instrument(vocals, piano, guitar, etc.), and list of covers is shown.
+  - 3) Actor clicks `Get` button of a cover, which loads the cover into `custom combination making area`.
+  - Actor repeats 1-3 until a custom combination is made.
+- Exception : 
+  - Same cover cannot be selected twice. (However, same instrument **can** be selected twice.)
+- Acceptance Test :
+  - Selected covers should be included in the custom combination
+  - If the completed combination does not exist, it should be newly added to the combination list
+
+**Functions in Cover List (sprint 3,4)**
+- Actor : `User` or `Guest`
+- Preconditions : 
+  - In **Song page**
+  - Actor clicked `+` button 
+  - Actor selected an instrument
 - Scenario
-  - (Optional) Click Name to jump to User Profile
-  - (Optional) Click Title to jump to cover detail page
-  - (Optional) Click each tag to jump to search Result page
-  - Click ‘Get’ Button to choose a cover 
-  - ‘Selected Cover Title’ is shown next to the chosen instrument type/ vocal
-  - (Optional) Click ‘Cover Row’ and Listen to one instrument or one cover
+  - List of covers is shown.
+  - Clicking `username` redirects to **User profile page**.
+  - Clicking `title` redirects to **Cover detail page**.
+  - Clicking each `tag` redirects to search result of that tag in **Main page**.
+  - Clicking the area inside the cover item (not `username`, `title` or `tag`) plays the cover.
+  - Actor Clicks `Get` button to choose cover.
+  - Selected cover's `title` is shown next to the chosen instrument icon.
 - Exception
-  - Clicking Name, Title, Tag does not redirect to corresponding page
-  - After clicking ‘Get’ Button, ‘Selected Cover Title’ is not shown next to chosen instrument type/vocal
-  - Clicking ‘Cover Row’ does not play the selected cover
 - Acceptance Test
-  - Every ‘jump’ works well
-  - Corresponding ‘Selected Cover Title’ is shown properly
-  - Listening to the selected cover works properly
+  - Every redirection should work well.
+  - Selected Cover's `title` should be shown properly.
+  - Listening to the selected cover should work properly.
 
-### **Cover**
-**Record new cover on cover combinations with RecordCoverPage (sprint 3)**
-- Actors : Player User
+### **Record Cover Page**
+**Record new cover in Record Cover Page (sprint 3)**
+- Actors : `User`
 - Preconditions :
-  - user should logged in
-  - user selected covers, and clicked “record’ button
+  - In **Song page**
+  - `User` selected covers and clicked `Record` button
 - Scenario :
-  - User plays his own play while listening to the selected cover combination or reference youtube song. Then, click the ‘Next’ button.
-  - The user fills the title, selects the instrument and genre, and adds tags.
-  - User can save this cover with ‘save’ button
-  - Move to CoverPage
-- Exception :
-  - The user does not record
-  - The user does not fill the title nor select the instrument.
-- acceptance test :
-  - The user records his or her own play, selects an instrument and fills the title of this cover. Then save a new cover in the selected song.
+  - **Record cover page** is loaded.
+  - `User` records while listening to the selected cover combination or youtube reference.
+  - `User` clicks `Next` button.
+  - **Create cover page**(also called 2nd page of Record cover page) is loaded.
+  - `User` inputs the title, instrument, genre, and tags.
+  - `User` clicks `Save` button.
+  - The cover is saved and **Cover page** is loaded.
+- Exception : 
+  - if `User` does not fill the title or instrument, `Save` button should be disabled.
+- Acceptance test :
+  - Live listening & recording should be implemented properly.
+  - New cover instance should be made properly.
+  - Inputs of title, instrument, genre, and tags should be saved.
 
-
-**Listen to the Cover in Cover Page (sprint 3)**
-- Actors : Player Users, anonymous Users
+### **Cover Page**
+**Listen to the Cover in Cover Page (Sprint 3)**
+- Actors : `User` or `Guest`
 - Preconditions :
-  - A user clicks the title of a cover in a SongPage.
+  - In **Song page**
+  - Actor clicks the title of a cover
 - Scenario :
-  - On the right side of the Cover Page, the user can find a headset button. 
-  - When the user clicks this button, the user can see a music player.
-  - This music player can play cover of this Cover page
-- Exception :
-  - None
-- acceptance test :
-  - When the user clicks play button, just play the cover
+  - **Cover page** is loaded.
+  - If `Play` button on the right side of the page is clicked, cover is played in `Player bar`.
+- Exception : 
+- Acceptance test :
+  - if `Play` button is clicked, the cover should be played.
 
 **Show Cover Information (sprint 3)**
-- actors : Player Users, anonymous Users
+- Actors : `User` or `Guest`
 - Preconditions :
-  - A user clicks the title of a cover in a SongPage.
+  - In **Song page**
+  - Actor clicks the title of a cover
 - Scenario :
-  - The user can see the genre, description, cover combination that is used for recording, and tags of this Cover.
+  - **Cover page** is loaded.
+  - The genre, description, tags can be seen.
+  - Cover combination which was used for the recording of this cover can also be seen.
 - Exception :
-  - None
-- acceptance test :
-  - User can see right Cover information clearly
+- Acceptance test :
+  - The cover information should be displayed clearly.
 
-**Edit Cover Information (sprint 4)**
-- actors : author of this Cover Page,  Admin User
+**Edit Cover Information (Sprint 4)**
+- Actors : User who is `Author` of this Cover page, `Admin`
 - Preconditions :
-  - the author or admin user is in CoverPage and clicks the ‘info’ button.
+  - In **Cover page**
+  - Actor clicks the `Edit` button.
 - Scenario :
-  - When the user clicks the 'edit’ button, the page is replaced with EditCoverPage which looks like RecordCoverPage’s second page.
-  - After edits, the user can save information with the ‘save’ button.
+  - **Edit cover page** is loaded, which looks like `Create cover page`.
+  - After edits, the user can save information with the `Save` button.
 - Exception :
-  - When the user clicks ‘save’ button, with black elements
-- acceptance test :
-  - After the user changes information and clicks the ‘save’ button, check whether the information is changed corectly.
+  - If necessary inputs are blank, `Save` button should be disabled.
+- Acceptance test :
+  - After Clicking the `Save` button, the information should be changed correctly.
 
-**Remove cover songs (sprint 3)**
-- actors : author of this Cover Page, Admin User
+**Remove Cover Songs (Sprint 3)**
+- Actors : User who is `Author` of this Cover page, `Admin`
 - Precondition :
-  - A user is in his or her CoverPage.
+  - In **Cover page**
+  - Actor clicks `Delete` button
 - Scenario :
-  - User clicks the ‘delete’ button to delete the cover of this CoverPage
+  - The cover song of this **Cover page** is deleted.
 - Exception :
-  - Remove cover that already used by another user
-- acceptance test :
-  - Remove the cover page with its comment, its tag, its likes and so on.
+  - If the cover is already deleted, do nothing.
+- Acceptance test :
+  - The cover page should be removed along with its comment, tag, likes, etc.
 
 
-### **Profile(sprint 3,4)**
-- Listing Covers
-  - listing all covers that user made
+### **Profile Page (Sprint 3,4)**
+- Cover list
+  - list all covers that the `User` made
 - Follow
-  - show following and follower counts
-  - following this profile
-- bio
-  - Show bio that user wrote
+  - show following and follower counts of the `User`
+  - show if the `Viewer` is following this profile
+- Bio
+  - Show bio that the `User` wrote
 
 ## 5. User Interface Requirements
 
@@ -317,4 +330,4 @@
 <img width="383" alt="User Profile" src="https://user-images.githubusercontent.com/69342392/137472007-bd4c07e7-3d33-4326-93bc-8945ea8ae2ec.png">
 
 ## Document Revision History
-- `Rev. 1.0 YYYY-MM-DD` - initial version
+- `Rev. 1.0 2021-10-16` - initial version
