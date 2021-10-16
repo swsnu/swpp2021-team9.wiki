@@ -299,7 +299,7 @@
 ## 5. User Interface Requirements
 
 ### 1) Main Page
-<img width="808" alt="메인페이지" src="https://user-images.githubusercontent.com/69342392/137471232-02422395-1253-46b4-9be5-5bed30e789d3.png">
+![image](https://user-images.githubusercontent.com/69342392/137573973-01584af7-b3c9-4921-9105-7d2f3e91cead.png)
 
 ### 2) Song Page
 <img width="601" alt="Song Page" src="https://user-images.githubusercontent.com/69342392/137471571-8c5d13ae-fb8e-4df9-ae1b-8b419fef4e9f.png">
