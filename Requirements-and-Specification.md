@@ -89,11 +89,11 @@
 
 **Sign In (sprint 2)**
 - Actors : `Guest`
-- Preconditions
+- Preconditions :
   - In **Main page**
   - `Guest` has already signed up before
   - `Guest` clicks `Sign in` button
-- Scenario
+- Scenario :
   - **Sign in page** is loaded
   - `Guest` enters email and password
   - `Sign in` Button is activated
@@ -127,20 +127,20 @@
 ### **Main Page**
 **Search Music (sprint 2)**
 - Actors : `User` or `Guest`
-- Preconditions: 
+- Preconditions : 
   - In **Main page**
   - Actor inputs search keyword in `search bar`
   - Actor clicks `Search` button
 - Scenario :
   - List all songs that match keywords by matching order(from most relevant).
-  - Show `Add song` button below the list, which loads **Record song page** when clicked.
+  - Show `Add song` button below the list, which loads **Create song page** when clicked.
 - Exception :
   - If `Guest` clicks `Add song` button, move to **Sign in page**.
 - Acceptance test :
   - The list should show all songs that match keywords.
   - The songs should be ordered by matching order.
 
-**Listen Music (sprint 2)**
+**Listen to Music (sprint 2)**
 - Actors  : `User` or `Guest`
 - Preconditions :
   - In **Main page**
@@ -149,7 +149,7 @@
   - When the actor clicks `Play` button of song, it is played and shown in the `Player bar`.
   - When the actor clicks title of song, **Song page** is loaded
 - Exception : 
-- acceptance test :
+- Acceptance test :
   - When clicking `Play` button, song should be played and shown well on `Player bar`.
   - When clicking title, **Song page** should be loaded correctly.
 
@@ -213,7 +213,7 @@
   - In **Song page**
   - Actor clicked `+` button 
   - Actor selected an instrument
-- Scenario
+- Scenario :
   - List of covers is shown.
   - Clicking `username` redirects to **User profile page**.
   - Clicking `title` redirects to **Cover detail page**.
@@ -221,8 +221,8 @@
   - Clicking the area inside the cover item (not `username`, `title` or `tag`) plays the cover.
   - Actor Clicks `Get` button to choose cover.
   - Selected cover's `title` is shown next to the chosen instrument icon.
-- Exception
-- Acceptance Test
+- Exception :
+- Acceptance Test :
   - Every redirection should work well.
   - Selected Cover's `title` should be shown properly.
   - Listening to the selected cover should work properly.
@@ -250,7 +250,7 @@
 
 ### **Cover Page**
 **Listen to the Cover in Cover Page (Sprint 3)**
-- Actors : `User` or `Guest`
+- Actor : `User` or `Guest`
 - Preconditions :
   - In **Song page**
   - Actor clicks the title of a cover
@@ -262,7 +262,7 @@
   - if `Play` button is clicked, the cover should be played.
 
 **Show Cover Information (sprint 3)**
-- Actors : `User` or `Guest`
+- Actor : `User` or `Guest`
 - Preconditions :
   - In **Song page**
   - Actor clicks the title of a cover
@@ -275,7 +275,7 @@
   - The cover information should be displayed clearly.
 
 **Edit Cover Information (Sprint 4)**
-- Actors : User who is `Author` of this Cover page, `Admin`
+- Actor : User who is `Author` of this Cover page, `Admin`
 - Preconditions :
   - In **Cover page**
   - Actor clicks the `Edit` button.
@@ -288,7 +288,7 @@
   - After Clicking the `Save` button, the information should be changed correctly.
 
 **Remove Cover Songs (Sprint 3)**
-- Actors : User who is `Author` of this Cover page, `Admin`
+- Actor : User who is `Author` of this Cover page, `Admin`
 - Precondition :
   - In **Cover page**
   - Actor clicks `Delete` button
