@@ -85,7 +85,7 @@
   - Does not enter email or password -> `Sign up` Button disabled
   - Email already exists -> should redirect to **Sign in page**
 - Acceptance Test : 
- - Email and password should be saved for the new user
+  - Email and password should be saved for the new user
 
 **Sign In (sprint 2)**
 - Actors : `Guest`
