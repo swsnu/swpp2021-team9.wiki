@@ -208,7 +208,7 @@
   - If the completed combination does not exist, it should be newly added to the combination list
 
 **Functions in Cover List (sprint 3,4)**
-- Actor : `User` or `Guest`
+- Actors : `User` or `Guest`
 - Preconditions : 
   - In **Song page**
   - Actor clicked `+` button 
@@ -250,7 +250,7 @@
 
 ### **Cover Page**
 **Listen to the Cover in Cover Page (Sprint 3)**
-- Actor : `User` or `Guest`
+- Actors : `User` or `Guest`
 - Preconditions :
   - In **Song page**
   - Actor clicks the title of a cover
@@ -262,7 +262,7 @@
   - if `Play` button is clicked, the cover should be played.
 
 **Show Cover Information (sprint 3)**
-- Actor : `User` or `Guest`
+- Actors : `User` or `Guest`
 - Preconditions :
   - In **Song page**
   - Actor clicks the title of a cover
@@ -275,7 +275,7 @@
   - The cover information should be displayed clearly.
 
 **Edit Cover Information (Sprint 4)**
-- Actor : User who is `Author` of this Cover page, `Admin`
+- Actors : User who is `Author` of this Cover page, `Admin`
 - Preconditions :
   - In **Cover page**
   - Actor clicks the `Edit` button.
@@ -288,7 +288,7 @@
   - After Clicking the `Save` button, the information should be changed correctly.
 
 **Remove Cover Songs (Sprint 3)**
-- Actor : User who is `Author` of this Cover page, `Admin`
+- Actors : User who is `Author` of this Cover page, `Admin`
 - Precondition :
   - In **Cover page**
   - Actor clicks `Delete` button
