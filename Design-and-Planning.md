@@ -7,7 +7,17 @@
 - [Document Revision History](#document-revision-history)
 
 ## 1. System Architecture
+### Outline
 
+### Model
+#### E-R Diagram
+
+#### Model Methods
+
+### View
+#### UI Flow
+
+#### Page Functions
 
 ## 2. Design Details
 ### Frontend Design
@@ -24,7 +34,11 @@
 
 
 ## 4. Testing Plan
+### Unit Tests
 
+### Functional Tests
+
+### Integration Tests
 
 ## Document Revision History
 - `Rev. 1.0 2021-XX-XX` - initial version
