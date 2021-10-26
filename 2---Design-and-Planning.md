@@ -17,6 +17,8 @@
 ### View
 #### UI Flow
 
+<img width="16384" alt="UI Flow (1)" src="https://user-images.githubusercontent.com/69342392/138871557-e5e8058d-e131-4b4f-9fef-9f5e3806600a.png">
+
 #### Page Functions
 
 ## 2. Design Details
