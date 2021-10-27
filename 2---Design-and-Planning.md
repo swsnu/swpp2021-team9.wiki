@@ -72,7 +72,7 @@ Below is the description for each model.
 
 <br/>
 
-> #### [Figma Link](https://www.figma.com/file/gNln0yZ7mLkvUX1IxviQQg/UI-Flow?node-id=0%3A1)
+> [**Figma Link**](https://www.figma.com/file/gNln0yZ7mLkvUX1IxviQQg/UI-Flow?node-id=0%3A1)   
 > To see the full UI flow in high definition, please visit the Figma link above.
 
 
