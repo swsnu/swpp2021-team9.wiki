@@ -419,7 +419,7 @@ The **Difficulty** is categorized into 1 ~ 5 stars.
 The **Time** needed for implementation is shown in days.   
 There are no hard dependencies among backend APIs, but every API should be made after the initializing step `B0.1`.
 
-|#|Model|API|Difficulty|Time(days)|Sprint|Assignee|
+|#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
 |`B0.1`|**Initializing**|make model|★★☆☆☆|2|2|종선|
 |`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|3|형욱|
@@ -448,7 +448,7 @@ There are no hard dependencies among backend APIs, but every API should be made 
 The **Difficulty** and **Time** columns are the same as backend.   
 The **Dependency** column shows which features it depends on. Only hard dependencies that are completely necessary are shown. Otherwise, it is possible to implement the feature with dummy models.
 
-|#|Page/Component|Feature|Dependency|Difficulty|Time(days)|Sprint|Assignee|
+|#|Page/Component|Feature|Dependency|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-|:-:|:-:|:-:|:-:|
 |`F1.1`|**Header**|Design, sign in / sign up buttons||★☆☆☆☆|1|3|종선|
 |`F1.3`||Sign out function|`B1.3`|★☆☆☆☆|2|3|종선|
