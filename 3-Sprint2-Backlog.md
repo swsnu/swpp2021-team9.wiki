@@ -1,8 +1,3 @@
-**Sprint 2 Plan**
-**Sprint 2 Achieved**
-**Sprint 2 Challenge**
-**Next Sprint Plan**
-
 ### Table of Contents
 
 - [1. Sprint 2 Plan](#1-sprint-2-plan)
