@@ -32,7 +32,6 @@
 ## 3. Sprint 2 Challenge
 We have considered two alternatives to implmement view count. One way was to declare view count as integer in cover model and to increment this variable by 1 when there is curl -X GET/api/cover/<id>/ request. Another way was to count view based on log. We have chosen the second alternative because real time view count is not cruical in our service. 
 
-### 3.1 Design and Planning : 
 ## 4. Next Sprint Plan
 ### 4.1 Backend Implmentation Plan
 
