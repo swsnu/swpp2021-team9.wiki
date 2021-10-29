@@ -435,9 +435,9 @@ There are no hard dependencies among backend APIs, but every API should be made 
 |`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
 |`B4.3`||`/combination/like/<id:int>/`|★☆☆☆☆|1|4|정윤|
 |`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|정윤|
-|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|3, 4|정윤|
+|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|4|정윤|
 |`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|정윤|
-|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|3|정윤|
+|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|4|정윤|
 
 <br/>
 
