@@ -45,7 +45,7 @@ Intermediary join tables in many-to-many relationships were left out for better 
 
 <br/>
 
-![model](https://user-images.githubusercontent.com/77932817/139003553-ee9de714-07d0-4829-81df-d649b57db39d.png)
+![model](https://user-images.githubusercontent.com/77932817/139421345-3e221abe-cd83-4938-aa90-bfc69ed9fb50.png)
 
 <br/>
 
@@ -422,21 +422,21 @@ There are no hard dependencies among backend APIs, but every API should be made 
 |#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
 |`B0.1`|**Initializing**|make model|★★☆☆☆|2|2|종선|
-|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|3|형욱|
-|`B1.2`||`/user/signin/`|★☆☆☆☆|1|3|형욱|
-|`B1.3`||`/user/signout/`|★☆☆☆☆|1|3|형욱|
-|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|3|형욱|
-|`B2.1`|**Instrument**|`/instrument/`|★☆☆☆☆|1|3|태원|
-|`B3.1`|**Cover**|`/cover/<songid:int>/`|★★☆☆☆|1|3|태원|
-|`B3.2`||`/cover/<songid:int>/<instrumentid:int>/`|★★☆☆☆|2|3|태원|
-|`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|3|태원|
+|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|형욱|
+|`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|형욱|
+|`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|형욱|
+|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|4|형욱|
+|`B2.1`|**Instrument**|`/instrument/`|★☆☆☆☆|1|4|태원|
+|`B3.1`|**Cover**|`/cover/<songid:int>/`|★★☆☆☆|1|4|태원|
+|`B3.2`||`/cover/<songid:int>/<instrumentid:int>/`|★★☆☆☆|2|4|태원|
+|`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|4|태원|
 |`B3.4`||`/cover/like/<id:int>/`|★☆☆☆☆|1|4|태원|
-|`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|3|정윤|
-|`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|3|정윤|
+|`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|4|정윤|
+|`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
 |`B4.3`||`/combination/like/<id:int>/`|★☆☆☆☆|1|4|정윤|
-|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|3|정윤|
+|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|정윤|
 |`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|3, 4|정윤|
-|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|3|정윤|
+|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|정윤|
 |`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|3|정윤|
 
 <br/>
@@ -456,12 +456,12 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 |`F2.1`|**Player Bar**|Dummy player bar||★☆☆☆☆|1|3|종선|
 |`F2.2`||Song playing, Play/Pause funciton|`F2.1`|★★★☆☆|2|3|종선|
 |`F2.3`||Previous/Next function|`F2.2, B4.1`|★★★☆☆|2|3|종선|
-|`F3.1`|**Album** (item of album list)|Dummy design||★☆☆☆☆|1|3|태원|
-|`F3.2`||Play function|`F2.1, F3.1`|★☆☆☆☆|1|3|태원|
-|`F3.3`||Spinning CD design|`F3.1`|★★☆☆☆|1|3|태원|
+|`F3.1`|**Album** (item of album list)|Dummy design||★☆☆☆☆|1|3|정윤|
+|`F3.2`||Play function|`F2.1, F3.1`|★☆☆☆☆|1|3|정윤|
+|`F3.3`||Spinning CD design|`F3.1`|★★☆☆☆|1|3|정윤|
 |`F4.1`|**Mini Player**|Dummy design||★☆☆☆☆|1|3|종선|
 |`F4.2`||Song playing, Play/Pause funciton|`F4.1`|★★★☆☆|2|3|종선|
-|`F5.1`|**Main Page**|Album list without recommendation algorithm|`F3.1, B5.1`|★★☆☆☆|2|3|태원|
+|`F5.1`|**Main Page**|Album list without recommendation algorithm|`F3.1, B5.1`|★★☆☆☆|2|3|정윤|
 |`F6.1`|**Sign Up, Sign In Page**|Input, dummy button||★☆☆☆☆|1|3|정윤|
 |`F6.2`||Connecting backend, authorization|`F6.1, B1.1, B1.2`|★★★☆☆|2|3|정윤|
 |`F7.1`|**Search Result Page**|Album list without query matching|`F3.1, B5.1`|★★☆☆☆|1|3|정윤|
