@@ -421,7 +421,7 @@ There are no hard dependencies among backend APIs, but every API should be made 
 
 |#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
-|`B0.1`|**Initializing**|make model|★★☆☆☆|2|2|종선|
+|`B0.1`|**Initializing**|make model|★★☆☆☆|2|4|종선|
 |`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|형욱|
 |`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|형욱|
 |`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|형욱|
@@ -451,7 +451,7 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 |#|Page/Component|Feature|Dependency|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-|:-:|:-:|:-:|:-:|
 |`F1.1`|**Header**|Design, sign in / sign up buttons||★☆☆☆☆|1|3|종선|
-|`F1.3`||Sign out function|`B1.3`|★☆☆☆☆|2|3|종선|
+|`F1.3`||Sign out function|`B1.3`|★☆☆☆☆|2|4|종선|
 |`F1.3`||Search bar, simple search algorithm||★★★☆☆|2|3|종선|
 |`F2.1`|**Player Bar**|Dummy player bar||★☆☆☆☆|1|3|종선|
 |`F2.2`||Song playing, Play/Pause funciton|`F2.1`|★★★☆☆|2|3|종선|
@@ -462,8 +462,8 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 |`F4.1`|**Mini Player**|Dummy design||★☆☆☆☆|1|3|종선|
 |`F4.2`||Song playing, Play/Pause funciton|`F4.1`|★★★☆☆|2|3|종선|
 |`F5.1`|**Main Page**|Album list without recommendation algorithm|`F3.1, B5.1`|★★☆☆☆|2|3|정윤|
-|`F6.1`|**Sign Up, Sign In Page**|Input, dummy button||★☆☆☆☆|1|3|정윤|
-|`F6.2`||Connecting backend, authorization|`F6.1, B1.1, B1.2`|★★★☆☆|2|3|정윤|
+|`F6.1`|**Sign Up, Sign In Page**|Input, dummy button||★☆☆☆☆|1|4|정윤|
+|`F6.2`||Connecting backend, authorization|`F6.1, B1.1, B1.2`|★★★☆☆|2|4|정윤|
 |`F7.1`|**Search Result Page**|Album list without query matching|`F3.1, B5.1`|★★☆☆☆|1|3|정윤|
 |`F7.2`||Add song button||★☆☆☆☆|1|3|정윤|
 |`F8.1`|**Song Page**|Song info area|`B5.4`|★★☆☆☆|1|3|태원|
@@ -486,8 +486,8 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 |`F11.8`||Step 2: Preview page|`F11.2`|★★☆☆☆|1|3|형욱|
 |`F11.9`||Step 3: Info page|`B3.3`|★☆☆☆☆|1|3|형욱|
 |`F11.10`||Prev / next buttons||★☆☆☆☆|1|3|형욱|
-|`F12.1`|**User Profile Page**|Basic info area, bio area|`B1.4`|★★☆☆☆|1|3,4|정윤|
-|`F12.2`||Cover area|`F4.1, B3.3`|★★☆☆☆|1|3,4|정윤|
+|`F12.1`|**User Profile Page**|Basic info area, bio area|`B1.4`|★★☆☆☆|1|4|정윤|
+|`F12.2`||Cover area|`F4.1, B3.3`|★★☆☆☆|1|4|정윤|
 |`F12.3`||name, bio editing|`F12.1`|★★☆☆☆|1|4|정윤|
 |`F12.4`||Profile photo editing|`F12.1`|★★★☆☆|1|4|정윤|
 
