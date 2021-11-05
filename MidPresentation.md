@@ -11,10 +11,11 @@
 
 ## Live Demo
 ### 1. Main Page
-The page that is shown when logged in (login function will be developed in sprint 4), to access other detailed function pages
+The page that is shown to access other detailed function pages
 
 ### Test:
 * Album list (without recommendation algorithm) is shown
+* Player bar with Singer-Song Title and Like/Unlike button is shown below 
 * Click 'Search' button to redirect to 'Search Result' Page 
 * Click each 'Album' to play a song
 
@@ -26,11 +27,13 @@ The page that is shown when user searches song name on the main page
 * Click 'Add song' button to redirect to 'Add Song' Page
 
 ### 3. Album
-Frontend Design that corresponds to a song
+Frontend Design that corresponds to a song page
 
 ### Test:
-* Show when an album is clicked, a song is played
+* Show when an album thumbnail is clicked, a song is played
+* Show when an Singer-Song Title is clicked, redirects to song page
 * Show spinning CD Design on the main page
+
 
 
 
