@@ -34,7 +34,25 @@ Frontend Design that corresponds to a song page
 * Show when an Singer-Song Title is clicked, redirects to song page
 * Show spinning CD Design on the main page
 
-### 4. Create Cover Page
+### 4. Create Song Page
+The page used to create new song pages
+
+### Test:
+* Show the page design and submit button
+* Actually creating song page is not possible due to backend being implemented in Sprint 4
+
+### 5. Song Page
+The page where top combinations are shown and new combinations can be made
+
+### Test:
+* Show the top combination list
+* Show the process of making a custom combination:
+  * Press the '+' button
+  * Select instrument from list
+  * Select cover from top cover list
+* Show when 'record' button is clicked, redirects to Create Cover Page
+
+### 6. Create Cover Page
 Page to register a new cover song.
 It consists of four steps.
 1. Listening to a song to refer to before recording.
@@ -48,7 +66,6 @@ It consists of four steps.
 * Record the song and check if it's uploaded.
 * Playing uploaded music.
 * Check if it's normally entered in detail input.
-
 
 
 
