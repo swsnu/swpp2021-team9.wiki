@@ -9,7 +9,6 @@
 2. Architecture
 3. ML feature
 
-
 ## Live Demo
 ### 0. Wrapper
 This element wraps all pages.
@@ -19,7 +18,7 @@ On botton of each pages, it show PlayerBar.
 ### 1. Main Page
 The page that is shown to access other detailed function pages
 
-### Test:
+#### Test:
 * Album list (without recommendation algorithm) is shown
 * Player bar with Singer-Song Title and Like/Unlike button is shown below 
 * Click 'Search' button to redirect to 'Search Result' Page 
@@ -28,14 +27,14 @@ The page that is shown to access other detailed function pages
 ### 2. Search Result Page
 The page that is shown when user searches song name on the main page 
 
-### Test:
+#### Test:
 * Album list (without matching the query) is shown
 * Click 'Add song' button to redirect to 'Add Song' Page
 
 ### 3. Album
 Frontend Design that corresponds to a song page
 
-### Test:
+#### Test:
 * Show when an album thumbnail is clicked, a song is played
 * Show when an Singer-Song Title is clicked, redirects to song page
 * Show spinning CD Design on the main page
@@ -43,14 +42,14 @@ Frontend Design that corresponds to a song page
 ### 4. Create Song Page
 The page used to create new song pages
 
-### Test:
+#### Test:
 * Show the page design and submit button
 * Actually creating song page is not possible due to backend being implemented in Sprint 4
 
 ### 5. Song Page
 The page where top combinations are shown and new combinations can be made
 
-### Test:
+#### Test:
 * Show the top combination list
 * Show the process of making a custom combination:
   * Press the '+' button
@@ -66,7 +65,7 @@ It consists of four steps.
 3. Play uploaded music.
 4. Enter detailed information.
 
-### Test
+#### Test
 * Click YouTube player and play the video.
 * Click the play button of the mini player to play the song.
 * Record the song and check if it's uploaded.
@@ -76,7 +75,7 @@ It consists of four steps.
 ### 7. Cover Page
 The page where show information of each cover
 
-### Test:
+#### Test:
 * Show information of each cover.
 * Paly cover with mini player.
 
@@ -84,5 +83,5 @@ The page where show information of each cover
 ### 8. PlayerBar
 This is a music player that can play combination of multiple covers, using `<audio>`s of html.
 
-### Text
+#### Text
 * Click play button and play combinations of covers.
