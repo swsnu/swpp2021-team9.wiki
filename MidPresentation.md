@@ -34,6 +34,21 @@ Frontend Design that corresponds to a song page
 * Show when an Singer-Song Title is clicked, redirects to song page
 * Show spinning CD Design on the main page
 
+### 4. Create Cover Page
+Page to register a new cover song.
+It consists of four steps.
+1. Listening to a song to refer to before recording.
+2. Recording or uploading a song.
+3. Play uploaded music.
+4. Enter detailed information.
+
+### Test
+* Click YouTube player and play the video.
+* Click the play button of the mini player to play the song.
+* Record the song and check if it's uploaded.
+* Playing uploaded music.
+* Check if it's normally entered in detail input.
+
 
 
 
