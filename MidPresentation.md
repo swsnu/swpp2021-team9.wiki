@@ -9,7 +9,13 @@
 2. Architecture
 3. ML feature
 
+
 ## Live Demo
+### 0. Wrapper
+This element wraps all pages.
+It show search, signin, signup buttons, and logo on top of each pages.
+On botton of each pages, it show PlayerBar.
+
 ### 1. Main Page
 The page that is shown to access other detailed function pages
 
@@ -67,8 +73,16 @@ It consists of four steps.
 * Playing uploaded music.
 * Check if it's normally entered in detail input.
 
+### 7. Cover Page
+The page where show information of each cover
+
+### Test:
+* Show information of each cover.
+* Paly cover with mini player.
 
 
+### 8. PlayerBar
+This is a music player that can play combination of multiple covers, using `<audio>`s of html.
 
-
-
+### Text
+* Click play button and play combinations of covers.
