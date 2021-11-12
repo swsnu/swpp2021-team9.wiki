@@ -1,18 +1,32 @@
 ### Table of Contents
 
 - [1. System Architecture](#1-system-architecture)
-  * [1.1. MVC Pattern](#11-mvc-pattern)
-  * [1.2. Model](#12-model)
-  * [1.3. View](#13-view)
-  * [1.4. Controller](#14-controller)
+  - [1.1. MVC Pattern](#11-mvc-pattern)
+  - [1.2. Model](#12-model)
+    - [E-R Diagram](#e-r-diagram)
+  - [1.3. View](#13-view)
+    - [UI Flow](#ui-flow)
+    - [Globally used components/containers](#globally-used-componentscontainers)
+    - [Pages](#pages)
+  - [1.4. Controller](#14-controller)
 - [2. Design Details](#2-design-details)
-  * [2.1. Frontend Design](#21-frontend-design)
-  * [2.2. Algorithms](#22-algorithms)
-  * [2.3. Backend Design](#23-backend-design)
+  - [2.1. Frontend Design](#21-frontend-design)
+    - [Components](#components)
+    - [Containers](#containers)
+    - [Services](#services)
+  - [2.2. Algorithms](#22-algorithms)
+    - [Components](#components-1)
+    - [Containers](#containers-1)
+    - [Services](#services-1)
+  - [2.3. Backend Design](#23-backend-design)
+    - [API](#api)
 - [3. Implementation Plan](#3-implementation-plan)
-  * [3.1. Backend Implementation Plan](#31-backend-implementation-plan)
-  * [3.2. Frontend Implementation Plan](#32-frontend-implementation-plan)
+  - [3.1. Backend Implementation Plan](#31-backend-implementation-plan)
+  - [3.2. Frontend Implementation Plan](#32-frontend-implementation-plan)
 - [4. Testing Plan](#4-testing-plan)
+  - [Unit Tests](#unit-tests)
+  - [Functional Tests](#functional-tests)
+  - [Acceptance & Integration Tests](#acceptance--integration-tests)
 - [Document Revision History](#document-revision-history)
 
 <br/>
@@ -143,7 +157,6 @@ The details of each page and component are explained below.
 **2. SearchResultPage**
 - Show list of songs that match query from most relevant
   - Click play button of item -> play top combination of the song
-  - Click author of item -> send to author's **ProfilePage**
   - Click other parts of item -> send to **SongPage**
 - Show `addSong` button
   - Click `addSong` -> send to **CreateSongPage**
@@ -237,12 +250,12 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 ### 2.1. Frontend Design
 
 #### Components
-![front_components](https://user-images.githubusercontent.com/77932817/139018239-4caed7a9-ed7f-4e28-8e86-91d6d45b948f.png)
+![front_components](https://user-images.githubusercontent.com/5417636/141515758-25f446ed-afc6-4ef3-8d82-de5f86aabdcd.png)
 
 <br/>
 
 #### Containers
-![front_container](https://user-images.githubusercontent.com/77932817/139022631-5958751b-5f8d-4a35-9df7-9439a946df03.png)
+![front_container](https://user-images.githubusercontent.com/5417636/141515768-7937e8b9-e7ea-49e5-ab20-f6db5e8451d8.png)
 
 <br/>
 
@@ -292,7 +305,6 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 
 **2. SearchResultPage**
 - `onResultLineClicked`: Redirect to SongPage of clicked song
-- `onResultAuthorClicked`: Redirect to ProfilePage of clicked user
 - `onResultPlayClicked`: Add to PlayBar's playlist.
 - `onAddSongClicked`: Redirect to CreateSongPage.
 
@@ -508,3 +520,4 @@ We would use Cucumber for acceptance testing and Travis CI for integration testi
 
 ## Document Revision History
 - `Rev. 1.0 2021-10-28` - initial version
+- `Rev. 1.1 2021-11-13` - edit song result
