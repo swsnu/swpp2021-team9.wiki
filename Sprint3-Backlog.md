@@ -51,6 +51,7 @@ User interface was mainly implemented for mid-term presentation.
 * Song page and Create Song page
 * Create Cover page
 * Main Page
+
 was implemented in sprint 3.
 
 ### 2.2 Github
