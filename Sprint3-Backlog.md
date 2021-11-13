@@ -60,7 +60,7 @@ were implemented in sprint 3.
 ### 2.3 Mid-term presentation and Live Demo
 
 ## 3. Sprint 3 Challenge
-When implementing the part to record music and check recorded sounds using the web audio API, libraries using vanilla javascript have become widely used. I had a hard time figuring out how to use this in React and writing test codes. In particular, the fact that jest does not support the web audio API made me spend a lot of time googling.(GoGiant1) 
+When implementing the part to record music and check recorded sounds using the web audio API, libraries using vanilla javascript have become widely used. I had a hard time figuring out how to use this in React and writing test codes. In particular, the fact that jest does not support the web audio API made me spend a lot of time googling.([GoGiant1](https://github.com/GoGiants1)) 
 
 ## 4. Next Sprint Plan
 ### 4.1 Backend Implmentation Plan
