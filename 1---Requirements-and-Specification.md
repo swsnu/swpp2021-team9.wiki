@@ -69,7 +69,9 @@
 
 ## 4. User Stories
 
-Stories for future sprints are listed below.
+Stories for future sprints are listed below.   
+Backend is not implemented in Sprint 3, so all user stories below can only be fully implemented after Sprint 4.   
+Until backend is completed, all data and server responses will be substituted with dummy data.
 
 ### **Player bar**
 
