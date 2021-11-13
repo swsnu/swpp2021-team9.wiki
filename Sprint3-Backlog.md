@@ -52,7 +52,7 @@ User interface was mainly implemented for mid-term presentation.
 * Create Cover page
 * Main Page
 
-was implemented in sprint 3.
+were implemented in sprint 3.
 
 ### 2.2 Github
 * coverall settings
