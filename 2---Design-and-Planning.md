@@ -517,8 +517,8 @@ If the audio editing function is not implemented smoothly on the frontend, we wi
 
 And the machine learning function, song recommendation feature, is planned in spring 4, but it is also a difficult part, and if the schedule is postponed due to implementations of other functions, implementation may be made in spring 5. If the model cannot be properly tuned due to the schedule, the plan will be revised to try the existing api or model.
 
-
 <br/>
+
 ---
 
 ## 4. Testing Plan
