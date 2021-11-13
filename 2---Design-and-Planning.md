@@ -505,6 +505,20 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 
 <br/>
 
+### 3.3. Risks associated with this plan and Plan B
+
+The risk of this plan is to implement audio editing feature and machine learning feature.
+
+The implementation of the back-end is set as sprint4. However, if not all of them are implemented so far, important functions will be implemented first. In particular, features related to the Song, Cover, and Combination models will be implemented preferentially in spring 4, and the insufficient parts will be implemented following in spring 5.
+
+The implementation of the front-end first implements features related to recording and playback in print3. In sprint 3, UI implementation is the top priority. And implementing complex logic such as integrating with the server and modifying audio files will be implemented in sprint4.
+
+If the audio editing function is not implemented smoothly on the frontend, we will consider proceeding with the project without the editing function, or creating a new audio file by editing audio on the server.
+
+And the machine learning function, song recommendation feature, is planned in spring 4, but it is also a difficult part, and if the schedule is postponed due to implementations of other functions, implementation may be made in spring 5. If the model cannot be properly tuned due to the schedule, the plan will be revised to try the existing api or model.
+
+
+<br/>
 ---
 
 ## 4. Testing Plan
@@ -521,3 +535,4 @@ We would use Cucumber for acceptance testing and Travis CI for integration testi
 ## Document Revision History
 - `Rev. 1.0 2021-10-28` - initial version
 - `Rev. 1.1 2021-11-13` - edit song result
+- `Rev. 1.2 2021-11-13` - add Risks associated with this plan and Plan B
