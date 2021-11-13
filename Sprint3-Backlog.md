@@ -1,10 +1,9 @@
 ### Table of Contents
 
 - [1. Sprint 3 Plan](#1-sprint-3-plan)
-- [2. Sprint 2 Achievements](#2-sprint-3-achievements)
-- [3. Sprint 2 Challenge](#3-sprint-3-challenge)
+- [2. Sprint 3 Achievements](#2-sprint-3-achievements)
+- [3. Sprint 3 Challenge](#3-sprint-3-challenge)
 - [4. Next Sprint Plan](#4-next-sprint-plan)
-- [Document Revision History](#document-revision-history)
 
 <br/>
 
