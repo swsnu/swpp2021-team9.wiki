@@ -9,6 +9,7 @@
     - [Globally used components/containers](#globally-used-componentscontainers)
     - [Pages](#pages)
   - [1.4. Controller](#14-controller)
+    - [HTTP Data Format](#http-data-format)
 - [2. Design Details](#2-design-details)
   - [2.1. Frontend Design](#21-frontend-design)
     - [Components](#components)
@@ -242,6 +243,104 @@ The details of each page and component are explained below.
 
 The controller will receive HTTP requests from the view(frontend) by the user, and respond with HTTP responses. The former is depicted by arrows from left to right, and the latter is depicted by arrows from right to left. On each arrow, the API and explanation is written.
 
+
+#### HTTP data format  
+
+**1. /user/signup/**
+![/user/signup](https://user-images.githubusercontent.com/89975108/141610366-3a9f63fa-3c2a-4af7-93e7-cc46cbfeba65.png)
+
+**2. /user/signin/**
+![image](https://user-images.githubusercontent.com/89975108/141610392-9ab24656-933f-497b-be83-43a09df749f4.png)
+
+**3. /user/signout/**
+![image](https://user-images.githubusercontent.com/89975108/141610416-64af85d3-7474-4473-b899-c14a2e4755d3.png)
+
+**4. /user/info/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610443-bdab19d6-5c74-4f75-ab51-4f0bd04f7152.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610460-4124abfa-7f58-40bc-b2fe-d2e50751b6c1.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610493-229b18a4-42dc-45eb-bd88-c03214710ac3.png)
+
+**5. /instrument/**
+![image](https://user-images.githubusercontent.com/89975108/141610525-ab0c90aa-c7d0-4a7c-a93c-ccbeff2aa0c2.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610544-409b635d-fba9-4f7d-9167-885f0e8b12d5.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610553-46ff50e3-8617-47dd-881f-c94cbdb714d5.png)
+
+**6. /cover/<songid:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610564-83d3d9e8-ca0c-4150-86cc-6fbade5f0967.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610578-2150a76e-e02d-472c-87a3-3ea3a1e14e0f.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610597-772abd10-1230-47b8-9c18-f12fb066a7a9.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610613-cd51ed2c-0ce5-4310-87cb-9becbc91be7a.png)
+
+**7. /cover/<songid:int>/<instrumentid:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610639-9823f5a2-cc98-403c-a5ed-7424ccaf6b12.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610652-b75aee1a-2481-49b3-80f8-02ec5590438e.png)
+
+**8. /cover/info/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610671-695dab9d-e5a0-4997-a0a7-82afc3ea44a4.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610677-f4717040-8de9-4e1d-b66f-5950244ce1be.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610681-da93c039-89e6-4bdc-842e-19bbee935b1e.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610694-bfbfb4b4-04d3-40f9-989a-f0e890d813b5.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610704-241b932c-00bd-4fb6-ac81-3d332dba78c3.png)
+
+**9. /cover/like/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610745-31ad902b-013a-40cd-90d7-6e2e4c70a6be.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610755-558b5207-d5ed-4da6-a062-dfe1545a86f7.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610772-e1b86391-bbb7-4e0f-9252-073d7e4abfdc.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610784-599c7b73-8ecd-4fe7-acb0-042932ac7899.png)
+
+**10. /combination/<songid:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610798-d744443d-250a-49d2-92c8-37f16751b7e7.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610807-867b79a3-6fae-4aad-9da9-ad1215899a7e.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610818-d222f6f4-98d0-445b-86e2-5e7b64809b03.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610835-22fcb2ec-bdb5-4d82-a77b-6a8cc9518837.png)
+
+**11. /combination/info/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610855-c34146cf-366d-4764-a5ab-0310a85f9dc5.png)
+
+**12. /combination/like/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141610889-7b365aac-364b-4b51-8e7e-65e43a516872.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610898-abb69447-4deb-49ad-bca4-2880280cf899.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610906-c7c16aa0-e28e-4ce9-a4a3-5eab8240b584.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141610914-9ce09844-c70c-490a-91ab-dce86194600b.png)
+
+**13. /song/**
+![image](https://user-images.githubusercontent.com/89975108/141611115-d4aa1d7d-f752-49dd-a11a-b5dd6cf7f16a.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141611042-c720a65b-b8fd-4526-a0b8-19806ddde8a4.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141611072-52e38bcf-e1af-45bb-a202-40165af199cc.png)
+
+**14. /song/main/**
+![image](https://user-images.githubusercontent.com/89975108/141610994-0f9fbf4d-2cc8-4ceb-8858-3f95550c4f0d.png)
+
+**15. /song/search/?q=<key:str>/**
+![image](https://user-images.githubusercontent.com/89975108/141611143-82fad474-6690-4264-9b40-ab8bfac2423a.png)
+
+**16. /song/info/<id:int>/**
+![image](https://user-images.githubusercontent.com/89975108/141611176-cf4970b0-7082-4431-b11d-8cddbaa24efc.png)
+
+![image](https://user-images.githubusercontent.com/89975108/141611195-9fd68a53-df77-4d5d-8891-3f3526c26a55.png)
 <br/>
 
 ---
@@ -536,3 +635,4 @@ We would use Cucumber for acceptance testing and Travis CI for integration testi
 - `Rev. 1.0 2021-10-28` - initial version
 - `Rev. 1.1 2021-11-13` - edit song result
 - `Rev. 1.2 2021-11-13` - add Risks associated with this plan and Plan B
+- `Rev. 1.3 2021-11-13` - add HTTP data format
