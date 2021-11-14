@@ -509,10 +509,10 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 |**Cover**|`/cover/<songid:int>/`|Get cover list|Create new cover|X|X|
 ||`/cover/<songid:int>/<instrumentid:int>/`|Get cover list with instrument|X|X|X|
 ||`/cover/info/<id:int>/`|Get specific cover info|X|Edit specific cover info|Delete specific cover|
-||`/cover/like/<id:int>/`|Get if user likes cover|User likes cover|X|User unlikes cover|
+||`/cover/like/<id:int>/`|Get if user likes cover|X|User likes/unlikes cover|X|
 |**Combination**|`/combination/<songid:int>/`|Get combination list|Create new combination|X|X|
 ||`/combination/info/<id:int>/`|Get specific combination info|X|X|X|
-||`/combination/like/<id:int>/`|Get if user likes combination|User likes combination|X|User unlikes combination|
+||`/combination/like/<id:int>/`|Get if user likes combination|X|User likes/unlikes combination|X|
 |**Song**|`/song/`|Get song list|Create new song|X|X|
 ||`/song/main/`|Get song recomemdation|X|X|X|
 ||`/song/search/?q=<key:str>/`|Get song search list|X|X|X|
