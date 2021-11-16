@@ -367,4 +367,4 @@ Until backend is completed, all data and server responses will be substituted wi
 
 - `Rev. 1.0 2021-10-16` - initial version
 - `Rev. 1.1 2021-10-30` - modified in Sprint 2
-- `Rev. 1.2 2021-11-3` - modified in Sprint 3
+- `Rev. 1.2 2021-11-13` - modified in Sprint 3
