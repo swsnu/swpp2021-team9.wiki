@@ -9,7 +9,7 @@
 
 ## 1. Project Abstract
 
-> in MetaBand, people can create **_band cover contents_** regardless of time and space. A **_cover_** is a performance of an existing song by other vocalists/instrumentalists. In MetaBand, you can **_record & upload_** song covers and **_listen_** to other people's covers.<br/> MetaBand specializes in connectivity between covers. Among the covers of a particular song,<br/> **1)** Anyone can listen to combinations of any covers simultaneously, and<br/> **2)** Anyone can record/upload their own cover while listening to that combination.<br/> For example, `guitarist G` may add guitar lines while listening to `vocalist V`'s vocals and `drummer D`'s drums. Another `vocalist V2` may hear `G`'s guitars and record their own vocals to it. These kinds of interactions make it possible to have limitless amount of **_cover combinations_**. A combination of covers is called a **_MetaBand_** (metaverse + band), since it is essentially a band formed virtually.<br/> MetaBand aims to be a place for people of any musical background, where one can musically connect with others without any constraints of offline meetings.
+> Bandcruit is a platform where band enthusiasts can easily create **_band cover contents_** regardless of time and space. A **_cover_** is defined as a performance of an existing song by other vocalists/instrumentalists. In Bandcruit, you can **_record & upload_** song covers with your vocals or instruments, and **_listen_** to other people's covers.<br/> Bandcruit specializes in connectivity between covers. Among the covers of a particular song,<br/> **1)** Anyone can listen to combinations of any covers simultaneously, and<br/> **2)** Anyone can record their own cover while listening to that combination and upload it.<br/> For example, a `guitarist G` may add guitar lines while listening to `vocalist V`'s vocals and `drummer D`'s drums. Another `vocalist V2` may hear `G`'s guitars and record their own vocals to it. These kinds of interactions make it possible to have limitless amount of **_cover combinations_**, and infinite possibilities for musical collaboration. Bandcruit aims to be a place for people of any musical background, where band enthusiasts can easily participate in musical activities and experience connections with other people without any constraints of real-time or off-line meetings.
 
 ## 2. Customer
 
@@ -367,4 +367,3 @@ Until backend is completed, all data and server responses will be substituted wi
 
 - `Rev. 1.0 2021-10-16` - initial version
 - `Rev. 1.1 2021-10-30` - modified in Sprint 2
-- `Rev. 1.2 2021-11-13` - modified in Sprint 3
