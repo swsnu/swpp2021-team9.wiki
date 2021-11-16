@@ -103,3 +103,5 @@ When implementing the part to record music and check recorded sounds using the w
 |`F12.3`||name, bio editing|`F12.1`|★★☆☆☆|1|4|정윤|
 |`F12.4`||Profile photo editing|`F12.1`|★★★☆☆|1|4|정윤|
 
+---
+- Tag: [#42](https://github.com/swsnu/swpp2021-team9/pull/42)
