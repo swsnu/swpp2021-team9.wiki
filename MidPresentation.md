@@ -1,5 +1,5 @@
 ## MidPresentation Structure
-1. Short Intro about Bandcruit project (2 min)
+1. Short Intro about MetaBand project (2 min)
 2. Live Demo (8 min)
 3. QnA (3 min)
 
