@@ -37,7 +37,7 @@
 ## 1. System Architecture
 ### 1.1. MVC Pattern
 
-Below is the Model-View-Controller pattern of Bandcruit's system architecture.   
+Below is the Model-View-Controller pattern of MetaBand's system architecture.   
 The backend consists of 8 models, and the frontend is largely divided into 7 pages.
 
 <br/><br/>
@@ -633,6 +633,4 @@ We would use Cucumber for acceptance testing and Travis CI for integration testi
 
 ## Document Revision History
 - `Rev. 1.0 2021-10-28` - initial version
-- `Rev. 1.1 2021-11-13` - edit song result
-- `Rev. 1.2 2021-11-13` - add Risks associated with this plan and Plan B
-- `Rev. 1.3 2021-11-13` - add HTTP data format
+- `Rev. 1.1 2021-11-13` - modified in Sprint 3
