@@ -69,13 +69,9 @@
 
 ## 4. User Stories
 
-Stories for future sprints are listed below.   
-Backend is not implemented in Sprint 3, so all user stories below can only be fully implemented after Sprint 4.   
-Until backend is completed, all data and server responses will be substituted with dummy data.
-
 ### **Player bar**
 
-**Player bar plays song (Sprint 3)**
+**Player bar plays song**
 
 - Actors : `User`
 - Preconditions :
@@ -96,7 +92,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **Main Page**
 
-**Search Music (Sprint 3)**
+**Search Music (Sprint 5)**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -112,7 +108,7 @@ Until backend is completed, all data and server responses will be substituted wi
   - The list should show all songs that match keywords.
   - The songs should be ordered by matching order.
 
-**Listen to Music (Sprint 3)**
+**Listen to Music**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -128,7 +124,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **Create Song Page**
 
-**Create Song Page (Sprint 3)**
+**Create Song Page**
 
 - Actors : `User`
 - Preconditions :
@@ -150,7 +146,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **Song Page**
 
-**Listen to Combination (Sprint 3)**
+**Listen to Combination**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -167,7 +163,7 @@ Until backend is completed, all data and server responses will be substituted wi
   - Correct **Song page** should be loaded.
   - When clicking `Listen`, the combination should play properly.
 
-**Make Custom Combination (Sprint 3)**
+**Make Custom Combination**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -183,7 +179,7 @@ Until backend is completed, all data and server responses will be substituted wi
   - Selected covers should be included in the custom combination
   - If the completed combination does not exist, it should be newly added to the combination list
 
-**Functions in Cover List (Sprint 3,4)**
+**Functions in Cover List (Sprint 4, 5)**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -206,7 +202,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **Create Cover Page**
 
-**Create new cover in Create Cover Page (Sprint 3, 4)**
+**Create new cover in Create Cover Page**
 
 - Actors : `User`
 - Preconditions :
@@ -232,7 +228,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **Cover Page**
 
-**Listen to the Cover in Cover Page (Sprint 3)**
+**Listen to the Cover in Cover Page**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -245,7 +241,7 @@ Until backend is completed, all data and server responses will be substituted wi
 - Acceptance test :
   - if `Play` button is clicked, the cover should be played.
 
-**Show Cover Information (Sprint 3)**
+**Show Cover Information**
 
 - Actors : `User` or `Guest`
 - Preconditions :
@@ -259,7 +255,7 @@ Until backend is completed, all data and server responses will be substituted wi
 - Acceptance test :
   - The cover information should be displayed clearly.
 
-**Edit Cover Information (Sprint 4)**
+**Edit Cover Information**
 
 - Actors : User who is `Author` of this Cover page, `Admin`
 - Preconditions :
@@ -273,7 +269,7 @@ Until backend is completed, all data and server responses will be substituted wi
 - Acceptance test :
   - After Clicking the `Save` button, the information should be changed correctly.
 
-**Remove Cover Songs (Sprint 4)**
+**Remove Cover Songs**
 
 - Actors : User who is `Author` of this Cover page, `Admin`
 - Precondition :
@@ -286,7 +282,7 @@ Until backend is completed, all data and server responses will be substituted wi
 - Acceptance test :
   - The cover page should be removed along with its comment, tag, likes, etc.
 
-### **Profile Page (Sprint 3,4)**
+### **Profile Page (Sprint 4)**
 
 - Cover list
   - list all covers that the `User` made
@@ -298,7 +294,7 @@ Until backend is completed, all data and server responses will be substituted wi
 
 ### **User Registration**
 
-**Sign Up (Sprint 4)**
+**Sign Up (Sprint 4, 5)**
 
 - Actors : `Guest`
 - Preconditions :
@@ -317,7 +313,7 @@ Until backend is completed, all data and server responses will be substituted wi
 - Acceptance Test :
   - Email and password should be saved for the new user
 
-**Sign In (Sprint 4)**
+**Sign In (Sprint 4, 5)**
 
 - Actors : `Guest`
 - Preconditions :
@@ -368,3 +364,4 @@ Until backend is completed, all data and server responses will be substituted wi
 - `Rev. 1.0 2021-10-16` - initial version
 - `Rev. 1.1 2021-10-30` - modified in Sprint 2
 - `Rev. 1.2 2021-11-13` - modified in Sprint 3
+- `Rev. 1.3 2021-11-27` - modified in Sprint 4
