@@ -145,14 +145,14 @@ These decisions had to be made as backend was initialized, to minimize the refac
 
 |#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
-|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|정윤|
-|`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|정윤|
-|`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|정윤|
-|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
-|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|형욱|
-|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|4|형욱, 종선|
-|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|형욱|
-|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|4|형욱|
+|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|5|정윤|
+|`B1.2`||`/user/signin/`|★☆☆☆☆|1|5|정윤|
+|`B1.3`||`/user/signout/`|★☆☆☆☆|1|5|정윤|
+|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|5|정윤|
+|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|5|형욱|
+|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|5|형욱, 종선|
+|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|5|형욱|
+|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|5|형욱|
 
 ### 4.2 Frontend Implementation Plan
 
