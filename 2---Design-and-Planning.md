@@ -533,22 +533,21 @@ There are no hard dependencies among backend APIs, but every API should be made 
 |#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
 |`B0.1`|**Initializing**|make model|★★☆☆☆|2|4|종선|
-|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|형욱|
-|`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|형욱|
-|`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|형욱|
-|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|4|형욱|
+|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|정윤|
+|`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|정윤|
+|`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|정윤|
+|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
 |`B2.1`|**Instrument**|`/instrument/`|★☆☆☆☆|1|4|태원|
 |`B3.1`|**Cover**|`/cover/<songid:int>/`|★★☆☆☆|1|4|태원|
 |`B3.2`||`/cover/<songid:int>/<instrumentid:int>/`|★★☆☆☆|2|4|태원|
-|`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|4|태원|
+|`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|4|종선|
 |`B3.4`||`/cover/like/<id:int>/`|★☆☆☆☆|1|4|태원|
-|`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|4|정윤|
-|`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
-|`B4.3`||`/combination/like/<id:int>/`|★☆☆☆☆|1|4|정윤|
-|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|정윤|
-|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|4|정윤|
-|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|정윤|
-|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|4|정윤|
+|`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|4|태원|
+|`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|태원|
+|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|형욱|
+|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|4|형욱, 종선|
+|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|형욱|
+|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|4|형욱|
 
 <br/>
 
