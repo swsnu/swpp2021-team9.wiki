@@ -1111,9 +1111,9 @@ The **Dependency** column shows which features it depends on. Only hard dependen
 | `F11.2`  |                                | Combination audio player                    | `F4.1, B4.1, B3.3`       |   ★☆☆☆☆    |  1   |   3    |   형욱   |
 | `F11.3`  |                                | Reference area                              | `F11.1, F11.2`           |   ★★☆☆☆    |  1   |   3    |   형욱   |
 | `F11.4`  |                                | Record function                             |                          |   ★★★★☆    |  3   |   3    |   형욱   |
-| `F11.5`  |                                | Record syncing                              | `F11.4`                  |   ★★★★★    |  4   |   4    |   형욱   |
+| `F11.5`  |                                | Record syncing                              | `F11.4`                  |   ★★★★★    |  4   |   4    |   형욱, 태원   |
 | `F11.6`  |                                | File upload function                        |                          |   ★★★☆☆    |  2   |   4    |   형욱   |
-| `F11.7`  |                                | File upload syncing                         | `F11.6`                  |   ★★★★★    |  3   |   4    |   형욱   |
+| `F11.7`  |                                | File upload syncing                         | `F11.6`                  |   ★★★★★    |  3   |   4, 5    |   형욱, 태원   |
 | `F11.8`  |                                | Step 2: Preview page                        | `F11.2`                  |   ★★☆☆☆    |  1   |   3    |   형욱   |
 | `F11.9`  |                                | Step 3: Info page                           | `B3.3`                   |   ★☆☆☆☆    |  1   |   3    |   형욱   |
 | `F11.10` |                                | Prev / next buttons                         |                          |   ★☆☆☆☆    |  1   |   3    |   형욱   |
