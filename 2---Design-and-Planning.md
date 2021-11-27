@@ -35,9 +35,10 @@
 ---
 
 ## 1. System Architecture
+
 ### 1.1. MVC Pattern
 
-Below is the Model-View-Controller pattern of MetaBand's system architecture.   
+Below is the Model-View-Controller pattern of MetaBand's system architecture.  
 The backend consists of 8 models, and the frontend is largely divided into 7 pages.
 
 <br/><br/>
@@ -52,10 +53,10 @@ The backend consists of 8 models, and the frontend is largely divided into 7 pag
 
 #### E-R Diagram
 
-**Rectangles** depict Django model entities. Attributes of the model are shown as a list inside the table with field name and type.    
-**PK** indicates primary key, listed at the top, and **FK** indicates foreign key.   
-**Lines** depict relations. explanation about the relation is written in the middle of each line.   
-The cardinality and ordinality of relations are denoted as numbers (0..*) on each end of the line.   
+**Rectangles** depict Django model entities. Attributes of the model are shown as a list inside the table with field name and type.  
+**PK** indicates primary key, listed at the top, and **FK** indicates foreign key.  
+**Lines** depict relations. explanation about the relation is written in the middle of each line.  
+The cardinality and ordinality of relations are denoted as numbers (0..\*) on each end of the line.  
 Intermediary join tables in many-to-many relationships were left out for better clarity.
 
 <br/>
@@ -66,16 +67,16 @@ Intermediary join tables in many-to-many relationships were left out for better 
 
 Below is the description for each model.
 
-|Model|Description|
-|:-|:-|
-|User|The user. Has bio(`Description`) and profile image(`Photo`). Can have followers and followings. Can submit instruments they can play. Can like covers and combinations.|
-|Song|Song with youtube reference video containing covers and combinations.|
-|Combination|Combination for a particular song, made by combining covers. Has views and likes.|
-|CombinationLog|Used to update viewcount of combinations.|
-|Cover|Cover for a particular song with a particular instrument, made by user. Has title, category, description, and tags added by user. Has views and likes.|
-|CoverLog|Used to update viewcount of covers.|
-|CoverTag|Used to depict each tag of covers.|
-|Instrument|Instrument used in covers by users.|
+| Model          | Description                                                                                                                                                             |
+| :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| User           | The user. Has bio(`Description`) and profile image(`Photo`). Can have followers and followings. Can submit instruments they can play. Can like covers and combinations. |
+| Song           | Song with youtube reference video containing covers and combinations.                                                                                                   |
+| Combination    | Combination for a particular song, made by combining covers. Has views and likes.                                                                                       |
+| CombinationLog | Used to update viewcount of combinations.                                                                                                                               |
+| Cover          | Cover for a particular song with a particular instrument, made by user. Has title, category, description, and tags added by user. Has views and likes.                  |
+| CoverLog       | Used to update viewcount of covers.                                                                                                                                     |
+| CoverTag       | Used to depict each tag of covers.                                                                                                                                      |
+| Instrument     | Instrument used in covers by users.                                                                                                                                     |
 
 <br/>
 
@@ -87,9 +88,8 @@ Below is the description for each model.
 
 <br/>
 
-> [**Figma Link**](https://www.figma.com/file/gNln0yZ7mLkvUX1IxviQQg/UI-Flow?node-id=0%3A1)   
+> [**Figma Link**](https://www.figma.com/file/gNln0yZ7mLkvUX1IxviQQg/UI-Flow?node-id=0%3A1)  
 > To see the full UI flow in high definition, please visit the Figma link above.
-
 
 **Main, SignIn, SignUp Page**
 ![UI 1](https://user-images.githubusercontent.com/77932817/139008457-9cfa0d03-ee35-4529-b564-22e08442d434.png)
@@ -120,6 +120,7 @@ The details of each page and component are explained below.
 #### Globally used components/containers
 
 **Header**
+
 - Present on every page
 - Show logo
 - Show search bar
@@ -131,6 +132,7 @@ The details of each page and component are explained below.
   - Click `signout` -> sign out
 
 **PlayerBar**
+
 - Present on every page except **SignUpPage** and **SignInPage**
 - Show buttons for playing combinations: play, pause, previous / next
 - Show current combination's song title, instrument icons
@@ -142,20 +144,24 @@ The details of each page and component are explained below.
 #### Pages
 
 **1. MainPage**
+
 - Show recommended song(`Album`) list
   - Click play button of `Album` -> play top combination of the song
   - Click author of item -> send to author's **ProfilePage**
   - Click other parts of `Album` -> send to **SongPage**
 
 **1-1. SignUpPage**
+
 - Get email, password, passwordConfirm input
   - Click confirm button -> sign up user and send to **MainPage**
 
 **1-2. SignInPage**
+
 - Get email, password input
   - Click confirm button -> sign in user and send to **MainPage**
 
 **2. SearchResultPage**
+
 - Show list of songs that match query from most relevant
   - Click play button of item -> play top combination of the song
   - Click other parts of item -> send to **SongPage**
@@ -163,6 +169,7 @@ The details of each page and component are explained below.
   - Click `addSong` -> send to **CreateSongPage**
 
 **3. SongPage**
+
 - Song info area
   - Show song image, title, singer, category, and `refLink` button
   - Click `refLink` -> send to reference video link
@@ -184,10 +191,12 @@ The details of each page and component are explained below.
   - Click `Record` -> send to **CreateCoverPage** with selected combination
 
 **3-1. CreateSongPage**
+
 - Get title, singer, category, reference link, description input
 - Click `confirm` button -> create and send to **SongPage**
 
 **4. CoverPage**
+
 - Cover info area
   - Show song image, title, singer and category
   - Show cover title and author
@@ -198,6 +207,7 @@ The details of each page and component are explained below.
   - Show description and tags
 
 **4-1. CreateCoverPage - Step 1: Record**
+
 - Reference area
   - If combination is selected -> show combination audio player
   - Else -> show reference Youtube video player
@@ -208,19 +218,21 @@ The details of each page and component are explained below.
     - Click -> live record the audio in sync with the reference
   - Click `Prev` button -> send to **SongPage**
   - Click `Next` button -> send to **Step 2**
-  
 
 **4-2. CreateCoverPage - Step 2: Preview**
+
 - Show reference player and preview player
 - Click `Prev` button -> send to **Step 1**
 - Click `Next` button -> send to **Step 3**
 
 **4-3. CreateCoverPage - Step 3: Info**
+
 - Get title, category, instrument, tags and description input
 - Click `Prev` button -> send to **Step 2**
 - Click `Next` button -> create and send to **CoverPage**
 
 **5. ProfilePage**
+
 - Basic info area
   - Show profile photo, name, followers and following count
   - Owner can edit photo, name
@@ -243,122 +255,611 @@ The details of each page and component are explained below.
 
 The controller will receive HTTP requests from the view(frontend) by the user, and respond with HTTP responses. The former is depicted by arrows from left to right, and the latter is depicted by arrows from right to left. On each arrow, the API and explanation is written.
 
+#### HTTP data format
 
-#### HTTP data format  
+**1-1. `user/signup/`**
 
-**1. /user/signup/**
-![/user/signup](https://user-images.githubusercontent.com/89975108/141610366-3a9f63fa-3c2a-4af7-93e7-cc46cbfeba65.png)
+> Request (`POST`)
+>
+> ```json
+> {
+>   "email": "example@snu.ac.kr",
+>   "password": "qwer1234"
+> }
+> ```
+>
+> Response (Status: `201`)
+>
+> ```json
+> {}
+> ```
 
-**2. /user/signin/**
-![image](https://user-images.githubusercontent.com/89975108/141610392-9ab24656-933f-497b-be83-43a09df749f4.png)
+**1-2. `user/signin/`**
 
-**3. /user/signout/**
-![image](https://user-images.githubusercontent.com/89975108/141610416-64af85d3-7474-4473-b899-c14a2e4755d3.png)
+> Request (`POST`)
+>
+> ```json
+> {
+>   "email": "example@snu.ac.kr",
+>   "password": "qwer1234"
+> }
+> ```
+>
+> Response (Status: `204`)
+>
+> ```json
+> {}
+> ```
 
-**4. /user/info/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610443-bdab19d6-5c74-4f75-ab51-4f0bd04f7152.png)
+**1-3. `user/signout/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610460-4124abfa-7f58-40bc-b2fe-d2e50751b6c1.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `204`)
+>
+> ```json
+> {}
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610493-229b18a4-42dc-45eb-bd88-c03214710ac3.png)
+**1-4. `user/info/<id:int>/`**
 
-**5. /instrument/**
-![image](https://user-images.githubusercontent.com/89975108/141610525-ab0c90aa-c7d0-4a7c-a93c-ccbeff2aa0c2.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": "1",
+>   "username": "swpp2020",
+>   "email": "swpp2020@snu.ac.kr",
+>   "password": "qwer1234",
+>   "description": "Description",
+>   "photo": "<user photo>",
+>   "followings": {},
+>   "instruments": {}
+> }
+> ```
+>
+> Request (`PUT`)
+>
+> ```json
+> {
+>   "description": "Edited Description"
+> }
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": "1",
+>   "username": "swpp2020",
+>   "email": "swpp2020@snu.ac.kr",
+>   "password": "qwer1234",
+>   "description": "Edited Description",
+>   "photo": "<user photo>",
+>   "followings": {},
+>   "instruments": {}
+> }
+> ```
+>
+> Request (`DELETE`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `204`)
+>
+> ```json
+> {}
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610544-409b635d-fba9-4f7d-9167-885f0e8b12d5.png)
+**2. `instrument/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610553-46ff50e3-8617-47dd-881f-c94cbdb714d5.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 0,
+>     "name": "Vocals"
+>   },
+>   {
+>     "id": 1,
+>     "name": "Guitar"
+>   }
+> ]
+> ```
+>
+> Request (`POST`)
+>
+> ```json
+> {
+>   "name": "Piano"
+> }
+> ```
+>
+> Response (Status: `201`)
+>
+> ```json
+> {
+>   "id": 2,
+>   "name": "Piano"
+> }
+> ```
 
-**6. /cover/<songid:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610564-83d3d9e8-ca0c-4150-86cc-6fbade5f0967.png)
+**3-1. `cover/<songid:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610578-2150a76e-e02d-472c-87a3-3ea3a1e14e0f.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 11425609,
+>     "audio": "<audio link 1>",
+>     "title": "Funky bass",
+>     "description": "Some jazzy bass",
+>     "user": {...},
+>     "song": {...},
+>     "instrument": 3,
+>     "tags": ["funky"],
+>     "views": 75114619,
+>     "combination_id": 91162842
+>   },
+>   {
+>     "id": 8145183,
+>     "audio": "<audio link 2>",
+>     "title": "METAL!!",
+>     "description": "thick guitar cover",
+>     "user": {...},
+>     "song": {...},
+>     "instrument": 1,
+>     "tags": ["cool", "massive"],
+>     "views": 12936493,
+>     "combination_id": 31474537
+>   }
+> ]
+> ```
+>
+> Request (`POST`)
+>
+> ```json
+> {
+>   "audio": "<audio link>",
+>   "title": "guitar cover!",
+>   "description": "cool guitars",
+>   "instrument": 1,
+>   "tags": ["cool", "cute"],
+>   "combination_id": 11298229
+> }
+> ```
+>
+> Response (Status: `201`)
+>
+> ```json
+> {
+>   "id": 11435674,
+>   "audio": "<audio link>",
+>   "title": "guitar cover!",
+>   "description": "cool guitars",
+>   "user": {...},
+>   "song": {...},
+>   "instrument": 1,
+>   "tags": ["cool", "cute"],
+>   "combination_id": 11298229
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610597-772abd10-1230-47b8-9c18-f12fb066a7a9.png)
+**3-2. `cover/<songid:int>/<instrumentid:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610613-cd51ed2c-0ce5-4310-87cb-9becbc91be7a.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 8145183,
+>     "audio": "<audio link 2>",
+>     "title": "METAL!!",
+>     "description": "thick guitar cover",
+>     "user": {...},
+>     "song": {...},
+>     "instrument": 1,
+>     "tags": ["cool", "massive"],
+>     "views": 12936493,
+>     "combination_id": 31474537
+>   }
+> ]
+> ```
 
-**7. /cover/<songid:int>/<instrumentid:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610639-9823f5a2-cc98-403c-a5ed-7424ccaf6b12.png)
+**3-3. /cover/info/<id:int>/**
 
-![image](https://user-images.githubusercontent.com/89975108/141610652-b75aee1a-2481-49b3-80f8-02ec5590438e.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": 11425609,
+>   "audio": "<audio link 1>",
+>   "title": "Funky bass",
+>   "description": "Some jazzy bass",
+>   "user": {...},
+>   "song": {...},
+>   "instrument": 3,
+>   "tags": ["funky"],
+>   "views": 75114619,
+>   "combination_id": 91162842
+> }
+> ```
+>
+> Request (`PUT`)
+>
+> ```json
+> {
+>   "title": "Cool Bass",
+>   "description": "Very very cool",
+>   "tags": ["cool", "lit"]
+> }
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": 11425609,
+>   "audio": "<audio link 1>",
+>   "title": "Cool Bass",
+>   "description": "Very very cool",
+>   "user": {...},
+>   "song": {...},
+>   "instrument": 3,
+>   "tags": ["cool", "lit"],
+>   "views": 75114619,
+>   "combination_id": 91162842
+> }
+> ```
+>
+> Request (`DELETE`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `204`)
+>
+> ```json
+> {}
+> ```
 
-**8. /cover/info/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610671-695dab9d-e5a0-4997-a0a7-82afc3ea44a4.png)
+**3-4. `cover/like/<id:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610677-f4717040-8de9-4e1d-b66f-5950244ce1be.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "isLike": false
+> }
+> ```
+>
+> Request (`PUT`)
+>
+> ```json
+> {
+>   "isLike": true
+> }
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "isLike": true
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610681-da93c039-89e6-4bdc-842e-19bbee935b1e.png)
+**4-1. `combination/<songid:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610694-bfbfb4b4-04d3-40f9-989a-f0e890d813b5.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 12364821,
+>     "covers": [...],
+>     "likes": 123
+>   },
+>   {
+>     "id": 23465719,
+>     "covers": [...],
+>     "likes": 39
+>   }
+> ]
+> ```
+>
+> Request (`POST`)
+>
+> ```json
+> {
+>   "covers": [11298123, 12483920]
+> }
+> ```
+>
+> Response (Status: `201`)
+>
+> ```json
+> {
+>   "id": 23645123,
+>   "covers": [{...}, {...}]
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610704-241b932c-00bd-4fb6-ac81-3d332dba78c3.png)
+**4-2. `combination/info/<id:int>/`**
 
-**9. /cover/like/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610745-31ad902b-013a-40cd-90d7-6e2e4c70a6be.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": 12364821,
+>   "covers": [...],
+>   "likes": 123
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610755-558b5207-d5ed-4da6-a062-dfe1545a86f7.png)
+**4-3. `combination/like/<id:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610772-e1b86391-bbb7-4e0f-9252-073d7e4abfdc.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "isLike": false
+> }
+> ```
+>
+> Request (`PUT`)
+>
+> ```json
+> {
+>   "isLike": true
+> }
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "isLike": true
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610784-599c7b73-8ecd-4fe7-acb0-042932ac7899.png)
+**5-1. `song/`**
 
-**10. /combination/<songid:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610798-d744443d-250a-49d2-92c8-37f16751b7e7.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 12375392,
+>     "title": "Bohemian Rhapsody",
+>     "singer": "Queen",
+>     "category": "Rock",
+>     "reference": "http://example1.com",
+>     "description": "Queen's magnum opus"
+>   },
+>   {
+>     "id": 12375393,
+>     "title": "Don't Stop Me Now",
+>     "singer": "Queen",
+>     "category": "Rock",
+>     "reference": "http://example2.com",
+>     "description": "Queen's magnum opus"
+>   }
+> ]
+> ```
+>
+> Request (`POST`)
+>
+> ```json
+> {
+>   "title": "Bohemian Rhapsody",
+>   "singer": "Queen",
+>   "category": "Rock",
+>   "reference": "http://example.com",
+>   "description": "Queen's magnum opus"
+> }
+> ```
+>
+> Response (Status: `201`)
+>
+> ```json
+> {
+>   "id": 12375392,
+>   "title": "Bohemian Rhapsody",
+>   "singer": "Queen",
+>   "category": "Rock",
+>   "reference": "http://example.com",
+>   "description": "Queen's magnum opus"
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610807-867b79a3-6fae-4aad-9da9-ad1215899a7e.png)
+**5-2. `song/main/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610818-d222f6f4-98d0-445b-86e2-5e7b64809b03.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 12375392,
+>     "title": "Bohemian Rhapsody",
+>     "singer": "Queen",
+>     "category": "Rock",
+>     "reference": "http://example1.com",
+>     "description": "Queen's magnum opus"
+>   },
+>   {
+>     "id": 12375393,
+>     "title": "Don't Stop Me Now",
+>     "singer": "Queen",
+>     "category": "Rock",
+>     "reference": "http://example2.com",
+>     "description": "Queen's magnum opus"
+>   }
+> ]
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610835-22fcb2ec-bdb5-4d82-a77b-6a8cc9518837.png)
+**5-3. `song/search/?q=<key:str>/`**
 
-**11. /combination/info/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610855-c34146cf-366d-4764-a5ab-0310a85f9dc5.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> [
+>   {
+>     "id": 12375392,
+>     "title": "Bohemian Rhapsody",
+>     "singer": "Queen",
+>     "category": "Rock",
+>     "reference": "http://example1.com",
+>     "description": "Queen's magnum opus"
+>   }
+> ]
+> ```
 
-**12. /combination/like/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141610889-7b365aac-364b-4b51-8e7e-65e43a516872.png)
+**5-4. `song/info/<id:int>/`**
 
-![image](https://user-images.githubusercontent.com/89975108/141610898-abb69447-4deb-49ad-bca4-2880280cf899.png)
+> Request (`GET`)
+>
+> ```json
+> {}
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": 12375392,
+>   "title": "Bohemian Rhapsody",
+>   "singer": "Queen",
+>   "category": "Rock",
+>   "reference": "http://example1.com",
+>   "description": "Queen's magnum opus"
+> }
+> ```
+>
+> Request (`PUT`)
+>
+> ```json
+> {
+>   "description": "Edited description"
+> }
+> ```
+>
+> Response (Status: `200`)
+>
+> ```json
+> {
+>   "id": 12375392,
+>   "title": "Bohemian Rhapsody",
+>   "singer": "Queen",
+>   "category": "Rock",
+>   "reference": "http://example1.com",
+>   "description": "Edited description"
+> }
+> ```
 
-![image](https://user-images.githubusercontent.com/89975108/141610906-c7c16aa0-e28e-4ce9-a4a3-5eab8240b584.png)
-
-![image](https://user-images.githubusercontent.com/89975108/141610914-9ce09844-c70c-490a-91ab-dce86194600b.png)
-
-**13. /song/**
-![image](https://user-images.githubusercontent.com/89975108/141611115-d4aa1d7d-f752-49dd-a11a-b5dd6cf7f16a.png)
-
-![image](https://user-images.githubusercontent.com/89975108/141611042-c720a65b-b8fd-4526-a0b8-19806ddde8a4.png)
-
-![image](https://user-images.githubusercontent.com/89975108/141611072-52e38bcf-e1af-45bb-a202-40165af199cc.png)
-
-**14. /song/main/**
-![image](https://user-images.githubusercontent.com/89975108/141610994-0f9fbf4d-2cc8-4ceb-8858-3f95550c4f0d.png)
-
-**15. /song/search/?q=<key:str>/**
-![image](https://user-images.githubusercontent.com/89975108/141611143-82fad474-6690-4264-9b40-ab8bfac2423a.png)
-
-**16. /song/info/<id:int>/**
-![image](https://user-images.githubusercontent.com/89975108/141611176-cf4970b0-7082-4431-b11d-8cddbaa24efc.png)
-
-![image](https://user-images.githubusercontent.com/89975108/141611195-9fd68a53-df77-4d5d-8891-3f3526c26a55.png)
 <br/>
 
 ---
 
 ## 2. Design Details
+
 ### 2.1. Frontend Design
 
 #### Components
+
 ![front_components](https://user-images.githubusercontent.com/5417636/141515758-25f446ed-afc6-4ef3-8d82-de5f86aabdcd.png)
 
 <br/>
 
 #### Containers
+
 ![front_container](https://user-images.githubusercontent.com/5417636/141515768-7937e8b9-e7ea-49e5-ab20-f6db5e8451d8.png)
 
 <br/>
 
 #### Services
+
 ![front_services](https://user-images.githubusercontent.com/77932817/139018444-237c9f89-7982-4974-81f1-f72b4ec823b1.png)
 
 <br/>
@@ -366,9 +867,11 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 ---
 
 ### 2.2. Algorithms
+
 #### Components
 
 **1. PlayerBar**
+
 - `onTitleClicked`: Redirect to SongPage of clicked song
 - `onPlayClicked`: Resume or pause playing combination.
 - `onNextClicked`: Play next combination in playlist.
@@ -377,6 +880,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `onUnlikeClicked`: Call backend API (`DELETE: "/combination/like/<id:int>/"`)
 
 **2. SimplePlayer**
+
 - `onPlayButtonClicked`: Resume playing combination.
 - `onPauseButtonClicked`: Resume playing combination.
 - `onLikeClicked`: Call backend API (`POST: "/combination/like/<id:int>/"`)
@@ -389,25 +893,31 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 #### Containers
 
 **0. Header**
+
 - `init`: Check user is logged in by calling backend API. Then, show login and logout button if user in not signed in, else show logout button.
 - `onSearchClicked`: Redirect to SearchResult page with search keyword as parameter.
 
 **1. MainPage**
+
 - `onAlbumTitleClicked`: Redirect to SongPage of clicked song
 - `onAlbumPlayClicked`: Add to PlayBar's playlist.
 
 **1-1. SignUpPage**
+
 - `onSignUpClicked`: Call backend API (`POST: "/user/signup/"`) with input email and password. If signin sucess, redirect to previous page.
 
 **1-2. SignInPage**
+
 - `onSignInClicked`: Call backend API (`POST: "/user/signin/"`) with input email and password. If login sucess, redirect to previous page.
 
 **2. SearchResultPage**
+
 - `onResultLineClicked`: Redirect to SongPage of clicked song
 - `onResultPlayClicked`: Add to PlayBar's playlist.
 - `onAddSongClicked`: Redirect to CreateSongPage.
 
 **3. SongPage**
+
 - `onRefLinkClicked`: Redirect to ref link url. Maybe youtube link.
 - `onCombinationGetClicked`: Get combination covers and put them into coverSelector.
 - `onCombinationListenClicked`: Add clicked combination to PlayBar's playlist.
@@ -419,36 +929,41 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `onCoverTitleClicked`: Redirect to Coverpage of clicked cover.
 
 **3-1. CreateSongPage**
+
 - `onConfirmClicked`: Check forms and call backend API (`POST: "/song/"`) with inputs.
 
 **4. CoverPage**
+
 - `onListenClicked`: Show new miniPlayer and start to play.
 - `onEditClicked`: Only for author. Show EditCover.
 - `onDeleteClicked`: Call backend API (`DELETE: "/cover/info/<id:int>/"`), and redirect to MainPage.
 
 **4-1. CreateCoverRecordPage**
+
 - `onFileDropped`: save file as recorded cover.
 - `onRecordClicked`: Start to play ref or selected combination, and start record.
 - `onCancelClicked`: Redirect to Main.
 - `onNextButtonClicked`: Check inputs and move to next step.
 
 **4-2. CreateCoverPreviewPage**
+
 - `onFileDropped`: save file as recorded cover.
 - `onRecordClicked`: Start to play ref or selected combination, and start record.
 - `onNextClicked`: Check inputs and move to next step.
 - `onPrevClicked`: Move to prev step.
 
 **4-3. CreateCoverInfoPage**
+
 - `onNextClicked`: Check inputs, call backend API (`POST: "/cover/<songid:int>/"`), and redirect to CoverPage.
 - `onPrevClicked`: Move to prev step.
 
 **5. ProfilePage**
+
 - `onCoveTitleClicked`: Redirect to Coverpage of clicked cover.
 - `onNameEditClicked`: Chage name editable, and show nameSubmit button.
 - `onNameSubmitClicked`: Submit to backend, and unshow nameSubmit button.
 - `onBioEditClicked`: Chage bio editable, and show bioSubmit button.
 - `onBioSubmitClicked`: Submit to backend, and unshow bioSubmit button.
-
 
 <br/>
 
@@ -457,6 +972,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 #### Services
 
 **1. UserService**
+
 - `sign_up(email:string, password:string)` : Call Backend signup API, and return the result.
 - `sign_in(email:string, password:string)` : Call Backend signin API, and return the result.
 - `sign_out()` : Call Backend signout API.
@@ -465,6 +981,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `delete_specific_user(id:int)` : Call Backend API and delete specific user.
 
 **2. SongService**
+
 - `create_new_song()` : Call Backend API and create new SongPage.
 - `get_song_list()` : Call Backend API and get all song list.
 - `get_song_recommendation()` : Call Backend API and get recommended song list .
@@ -473,6 +990,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `edit_specific_song(id:int)` : Call Backend API and edit specific song information.
 
 **3. CoverService**
+
 - `create_new_cover(songid:int)` : Call Backend API and create new CoverPage.
 - `get_cover_list(songid:int)` : Call Backend API and get all cover list.
 - `get_cover_list_instrument(songid:int, instrumentid:int)` : Call Backend API and return cover list including specific instrument.
@@ -481,6 +999,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `delete_specific_cover(id:int)` : Call Backend API and delete specific cover.
 
 **4. Combination Service**
+
 - `get_combination_list(songid:int)` : Call Backend API and return combination list of requested song.
 - `create_new_combination(songid:int)` : Call Backend API and create new combination.
 - `get_combination_info(id:int)` : Call Backend API and get specific combination information.
@@ -489,6 +1008,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 - `unset_combination_like(id:int)` : Call Backend API and set like flag to 0.
 
 **5.Instrument Service**
+
 - `get_instrument_list()` : Call Backend API and get instrument list.
 - `create_instrument()` : Call Backend API and add new instrument.
 
@@ -497,26 +1017,27 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 ---
 
 ### 2.3. Backend Design
+
 #### API
 
-|Model|API|GET|POST|PUT|DELETE|
-|---|---|---|---|---|---|
-|**User**|`/user/signup/`|X|Sign up(create new user)|X|X|
-||`/user/signin/`|X|Sign in|X|X|
-||`/user/signout/`|Sign out|X|X|X|
-||`/user/info/<id:int>/`|Get specific user|X|Edit specific user info|Delete specific user|
-|**Instrument**|`/instrument/`|Get instrument list|(admin) Create new instrument|X|X|
-|**Cover**|`/cover/<songid:int>/`|Get cover list|Create new cover|X|X|
-||`/cover/<songid:int>/<instrumentid:int>/`|Get cover list with instrument|X|X|X|
-||`/cover/info/<id:int>/`|Get specific cover info|X|Edit specific cover info|Delete specific cover|
-||`/cover/like/<id:int>/`|Get if user likes cover|X|User likes/unlikes cover|X|
-|**Combination**|`/combination/<songid:int>/`|Get combination list|Create new combination|X|X|
-||`/combination/info/<id:int>/`|Get specific combination info|X|X|X|
-||`/combination/like/<id:int>/`|Get if user likes combination|X|User likes/unlikes combination|X|
-|**Song**|`/song/`|Get song list|Create new song|X|X|
-||`/song/main/`|Get song recomemdation|X|X|X|
-||`/song/search/?q=<key:str>/`|Get song search list|X|X|X|
-||`/song/info/<id:int>/`|Get specific song|X|Edit specific song info|X|
+| Model           | API                                       | GET                            | POST                          | PUT                            | DELETE                |
+| --------------- | ----------------------------------------- | ------------------------------ | ----------------------------- | ------------------------------ | --------------------- |
+| **User**        | `/user/signup/`                           | X                              | Sign up(create new user)      | X                              | X                     |
+|                 | `/user/signin/`                           | X                              | Sign in                       | X                              | X                     |
+|                 | `/user/signout/`                          | Sign out                       | X                             | X                              | X                     |
+|                 | `/user/info/<id:int>/`                    | Get specific user              | X                             | Edit specific user info        | Delete specific user  |
+| **Instrument**  | `/instrument/`                            | Get instrument list            | (admin) Create new instrument | X                              | X                     |
+| **Cover**       | `/cover/<songid:int>/`                    | Get cover list                 | Create new cover              | X                              | X                     |
+|                 | `/cover/<songid:int>/<instrumentid:int>/` | Get cover list with instrument | X                             | X                              | X                     |
+|                 | `/cover/info/<id:int>/`                   | Get specific cover info        | X                             | Edit specific cover info       | Delete specific cover |
+|                 | `/cover/like/<id:int>/`                   | Get if user likes cover        | X                             | User likes/unlikes cover       | X                     |
+| **Combination** | `/combination/<songid:int>/`              | Get combination list           | Create new combination        | X                              | X                     |
+|                 | `/combination/info/<id:int>/`             | Get specific combination info  | X                             | X                              | X                     |
+|                 | `/combination/like/<id:int>/`             | Get if user likes combination  | X                             | User likes/unlikes combination | X                     |
+| **Song**        | `/song/`                                  | Get song list                  | Create new song               | X                              | X                     |
+|                 | `/song/main/`                             | Get song recomemdation         | X                             | X                              | X                     |
+|                 | `/song/search/?q=<key:str>/`              | Get song search list           | X                             | X                              | X                     |
+|                 | `/song/info/<id:int>/`                    | Get specific song              | X                             | Edit specific song info        | X                     |
 
 <br/>
 
@@ -526,28 +1047,28 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 
 ### 3.1. Backend Implementation Plan
 
-The **Difficulty** is categorized into 1 ~ 5 stars.   
-The **Time** needed for implementation is shown in days.   
+The **Difficulty** is categorized into 1 ~ 5 stars.  
+The **Time** needed for implementation is shown in days.  
 There are no hard dependencies among backend APIs, but every API should be made after the initializing step `B0.1`.
 
-|#|Model|API|Difficulty|Time|Sprint|Assignee|
-|:-:|:-|:-|:-:|:-:|:-:|:-:|
-|`B0.1`|**Initializing**|make model|★★☆☆☆|2|4|종선|
-|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|4|정윤|
-|`B1.2`||`/user/signin/`|★☆☆☆☆|1|4|정윤|
-|`B1.3`||`/user/signout/`|★☆☆☆☆|1|4|정윤|
-|`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|4|정윤|
-|`B2.1`|**Instrument**|`/instrument/`|★☆☆☆☆|1|4|태원|
-|`B3.1`|**Cover**|`/cover/<songid:int>/`|★★☆☆☆|1|4|태원|
-|`B3.2`||`/cover/<songid:int>/<instrumentid:int>/`|★★☆☆☆|2|4|태원|
-|`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|4|종선|
-|`B3.4`||`/cover/like/<id:int>/`|★☆☆☆☆|1|4|태원|
-|`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|4|태원|
-|`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|태원|
-|`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|형욱|
-|`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|4|형욱, 종선|
-|`B5.3`||`/song/search/?q=<key:str>/`|★★☆☆☆|2|4|형욱|
-|`B5.4`||`/song/info/<id:int>/`|★★☆☆☆|2|4|형욱|
+|   #    | Model            | API                                           | Difficulty | Time | Sprint |  Assignee  |
+| :----: | :--------------- | :-------------------------------------------- | :--------: | :--: | :----: | :--------: |
+| `B0.1` | **Initializing** | make model                                    |   ★★☆☆☆    |  2   |   4    |    종선    |
+| `B1.1` | **User**         | `/user/signup/`                               |   ★★☆☆☆    |  2   |   4    |    정윤    |
+| `B1.2` |                  | `/user/signin/`                               |   ★☆☆☆☆    |  1   |   4    |    정윤    |
+| `B1.3` |                  | `/user/signout/`                              |   ★☆☆☆☆    |  1   |   4    |    정윤    |
+| `B1.4` |                  | `/user/info/<id:int>/`                        |   ★☆☆☆☆    |  1   |   4    |    정윤    |
+| `B2.1` | **Instrument**   | `/instrument/`                                |   ★☆☆☆☆    |  1   |   4    |    태원    |
+| `B3.1` | **Cover**        | `/cover/<songid:int>/`                        |   ★★☆☆☆    |  1   |   4    |    태원    |
+| `B3.2` |                  | `/cover/<songid:int>/<instrumentid:int>/`     |   ★★☆☆☆    |  2   |   4    |    태원    |
+| `B3.3` |                  | `/cover/info/<id:int>/`                       |   ★★★☆☆    |  2   |   4    |    종선    |
+| `B3.4` |                  | `/cover/like/<id:int>/`                       |   ★☆☆☆☆    |  1   |   4    |    태원    |
+| `B4.1` | **Combination**  | `/combination/<songid:int>/`                  |   ★★☆☆☆    |  2   |   4    |    태원    |
+| `B4.2` |                  | `/combination/info/<id:int>/`                 |   ★☆☆☆☆    |  1   |   4    |    태원    |
+| `B5.1` | **Song**         | `/song/`                                      |   ★★☆☆☆    |  2   |   4    |    형욱    |
+| `B5.2` |                  | `/song/main/` **\*Needs song recommendation** |   ★★★★☆    |  4   |   4    | 형욱, 종선 |
+| `B5.3` |                  | `/song/search/?q=<key:str>/`                  |   ★★☆☆☆    |  2   |   4    |    형욱    |
+| `B5.4` |                  | `/song/info/<id:int>/`                        |   ★★☆☆☆    |  2   |   4    |    형욱    |
 
 <br/>
 
@@ -555,55 +1076,55 @@ There are no hard dependencies among backend APIs, but every API should be made 
 
 ### 3.2. Frontend Implementation Plan
 
-The **Difficulty** and **Time** columns are the same as backend.   
+The **Difficulty** and **Time** columns are the same as backend.  
 The **Dependency** column shows which features it depends on. Only hard dependencies that are completely necessary are shown. Otherwise, it is possible to implement the feature with dummy models.
 
-|#|Page/Component|Feature|Dependency|Difficulty|Time|Sprint|Assignee|
-|:-:|:-|:-|:-|:-:|:-:|:-:|:-:|
-|`F1.1`|**Header**|Design, sign in / sign up buttons||★☆☆☆☆|1|3|종선|
-|`F1.3`||Sign out function|`B1.3`|★☆☆☆☆|2|4|종선|
-|`F1.3`||Search bar, simple search algorithm||★★★☆☆|2|3|종선|
-|`F2.1`|**Player Bar**|Dummy player bar||★☆☆☆☆|1|3|종선|
-|`F2.2`||Song playing, Play/Pause funciton|`F2.1`|★★★☆☆|2|3|종선|
-|`F2.3`||Previous/Next function|`F2.2, B4.1`|★★★☆☆|2|3|종선|
-|`F3.1`|**Album** (item of album list)|Dummy design||★☆☆☆☆|1|3|정윤|
-|`F3.2`||Play function|`F2.1, F3.1`|★☆☆☆☆|1|3|정윤|
-|`F3.3`||Spinning CD design|`F3.1`|★★☆☆☆|1|3|정윤|
-|`F4.1`|**Mini Player**|Dummy design||★☆☆☆☆|1|3|종선|
-|`F4.2`||Song playing, Play/Pause funciton|`F4.1`|★★★☆☆|2|3|종선|
-|`F5.1`|**Main Page**|Album list without recommendation algorithm|`F3.1, B5.1`|★★☆☆☆|2|3|정윤|
-|`F6.1`|**Sign Up, Sign In Page**|Input, dummy button||★☆☆☆☆|1|4|정윤|
-|`F6.2`||Connecting backend, authorization|`F6.1, B1.1, B1.2`|★★★☆☆|2|4|정윤|
-|`F7.1`|**Search Result Page**|Album list without query matching|`F3.1, B5.1`|★★☆☆☆|1|3|정윤|
-|`F7.2`||Add song button||★☆☆☆☆|1|3|정윤|
-|`F8.1`|**Song Page**|Song info area|`B5.4`|★★☆☆☆|1|3|태원|
-|`F8.2`||Top combination list|`F2.1, B5.1, B4.1, B4.2`|★★★☆☆|2|3,4|태원|
-|`F8.3`||Top cover list|`F4.1, B4.1, B3.1, B3.3`|★★★☆☆|2|3,4|태원|
-|`F8.4`||Combination making function|`F8.2, F8.3`|★★★☆☆|2|3,4|태원|
-|`F8.5`||Play / record buttons|`F2.1, F8.4`|★☆☆☆☆|1|4|태원|
-|`F9.1`|**Create Song Page**|Input, confirm button|`B5.1`|★★☆☆☆|1|3|태원|
-|`F10.1`|**Cover Page**|Cover info area|`B3.1, B3.3`|★★☆☆☆|1|3|종선|
-|`F10.2`||Listen area|`F4.1`|★★☆☆☆|1|3|종선|
-|`F10.3`||Delete cover|`F10.1`|★☆☆☆☆|1|3|종선|
-|`F10.4`||Edit cover info|`F10.1`|★★★☆☆|2|4|종선|
-|`F11.1`|**Create Cover Page**|Reference youtube video player||★★★☆☆|1|3|형욱|
-|`F11.2`||Combination audio player|`F4.1, B4.1, B3.3`|★☆☆☆☆|1|3|형욱|
-|`F11.3`||Reference area|`F11.1, F11.2`|★★☆☆☆|1|3|형욱|
-|`F11.4`||Record function||★★★★☆|3|3|형욱|
-|`F11.5`||Record syncing|`F11.4`|★★★★★|4|4|형욱|
-|`F11.6`||File upload function||★★★☆☆|2|4|형욱|
-|`F11.7`||File upload syncing|`F11.6`|★★★★★|3|4|형욱|
-|`F11.8`||Step 2: Preview page|`F11.2`|★★☆☆☆|1|3|형욱|
-|`F11.9`||Step 3: Info page|`B3.3`|★☆☆☆☆|1|3|형욱|
-|`F11.10`||Prev / next buttons||★☆☆☆☆|1|3|형욱|
-|`F12.1`|**User Profile Page**|Basic info area, bio area|`B1.4`|★★☆☆☆|1|4|정윤|
-|`F12.2`||Cover area|`F4.1, B3.3`|★★☆☆☆|1|4|정윤|
-|`F12.3`||name, bio editing|`F12.1`|★★☆☆☆|1|4|정윤|
-|`F12.4`||Profile photo editing|`F12.1`|★★★☆☆|1|4|정윤|
+|    #     | Page/Component                 | Feature                                     | Dependency               | Difficulty | Time | Sprint | Assignee |
+| :------: | :----------------------------- | :------------------------------------------ | :----------------------- | :--------: | :--: | :----: | :------: |
+|  `F1.1`  | **Header**                     | Design, sign in / sign up buttons           |                          |   ★☆☆☆☆    |  1   |   3    |   종선   |
+|  `F1.3`  |                                | Sign out function                           | `B1.3`                   |   ★☆☆☆☆    |  2   |   4    |   종선   |
+|  `F1.3`  |                                | Search bar, simple search algorithm         |                          |   ★★★☆☆    |  2   |   3    |   종선   |
+|  `F2.1`  | **Player Bar**                 | Dummy player bar                            |                          |   ★☆☆☆☆    |  1   |   3    |   종선   |
+|  `F2.2`  |                                | Song playing, Play/Pause funciton           | `F2.1`                   |   ★★★☆☆    |  2   |   3    |   종선   |
+|  `F2.3`  |                                | Previous/Next function                      | `F2.2, B4.1`             |   ★★★☆☆    |  2   |   3    |   종선   |
+|  `F3.1`  | **Album** (item of album list) | Dummy design                                |                          |   ★☆☆☆☆    |  1   |   3    |   정윤   |
+|  `F3.2`  |                                | Play function                               | `F2.1, F3.1`             |   ★☆☆☆☆    |  1   |   3    |   정윤   |
+|  `F3.3`  |                                | Spinning CD design                          | `F3.1`                   |   ★★☆☆☆    |  1   |   3    |   정윤   |
+|  `F4.1`  | **Mini Player**                | Dummy design                                |                          |   ★☆☆☆☆    |  1   |   3    |   종선   |
+|  `F4.2`  |                                | Song playing, Play/Pause funciton           | `F4.1`                   |   ★★★☆☆    |  2   |   3    |   종선   |
+|  `F5.1`  | **Main Page**                  | Album list without recommendation algorithm | `F3.1, B5.1`             |   ★★☆☆☆    |  2   |   3    |   정윤   |
+|  `F6.1`  | **Sign Up, Sign In Page**      | Input, dummy button                         |                          |   ★☆☆☆☆    |  1   |   4    |   정윤   |
+|  `F6.2`  |                                | Connecting backend, authorization           | `F6.1, B1.1, B1.2`       |   ★★★☆☆    |  2   |   4    |   정윤   |
+|  `F7.1`  | **Search Result Page**         | Album list without query matching           | `F3.1, B5.1`             |   ★★☆☆☆    |  1   |   3    |   정윤   |
+|  `F7.2`  |                                | Add song button                             |                          |   ★☆☆☆☆    |  1   |   3    |   정윤   |
+|  `F8.1`  | **Song Page**                  | Song info area                              | `B5.4`                   |   ★★☆☆☆    |  1   |   3    |   태원   |
+|  `F8.2`  |                                | Top combination list                        | `F2.1, B5.1, B4.1, B4.2` |   ★★★☆☆    |  2   |  3,4   |   태원   |
+|  `F8.3`  |                                | Top cover list                              | `F4.1, B4.1, B3.1, B3.3` |   ★★★☆☆    |  2   |  3,4   |   태원   |
+|  `F8.4`  |                                | Combination making function                 | `F8.2, F8.3`             |   ★★★☆☆    |  2   |  3,4   |   태원   |
+|  `F8.5`  |                                | Play / record buttons                       | `F2.1, F8.4`             |   ★☆☆☆☆    |  1   |   4    |   태원   |
+|  `F9.1`  | **Create Song Page**           | Input, confirm button                       | `B5.1`                   |   ★★☆☆☆    |  1   |   3    |   태원   |
+| `F10.1`  | **Cover Page**                 | Cover info area                             | `B3.1, B3.3`             |   ★★☆☆☆    |  1   |   3    |   종선   |
+| `F10.2`  |                                | Listen area                                 | `F4.1`                   |   ★★☆☆☆    |  1   |   3    |   종선   |
+| `F10.3`  |                                | Delete cover                                | `F10.1`                  |   ★☆☆☆☆    |  1   |   3    |   종선   |
+| `F10.4`  |                                | Edit cover info                             | `F10.1`                  |   ★★★☆☆    |  2   |   4    |   종선   |
+| `F11.1`  | **Create Cover Page**          | Reference youtube video player              |                          |   ★★★☆☆    |  1   |   3    |   형욱   |
+| `F11.2`  |                                | Combination audio player                    | `F4.1, B4.1, B3.3`       |   ★☆☆☆☆    |  1   |   3    |   형욱   |
+| `F11.3`  |                                | Reference area                              | `F11.1, F11.2`           |   ★★☆☆☆    |  1   |   3    |   형욱   |
+| `F11.4`  |                                | Record function                             |                          |   ★★★★☆    |  3   |   3    |   형욱   |
+| `F11.5`  |                                | Record syncing                              | `F11.4`                  |   ★★★★★    |  4   |   4    |   형욱   |
+| `F11.6`  |                                | File upload function                        |                          |   ★★★☆☆    |  2   |   4    |   형욱   |
+| `F11.7`  |                                | File upload syncing                         | `F11.6`                  |   ★★★★★    |  3   |   4    |   형욱   |
+| `F11.8`  |                                | Step 2: Preview page                        | `F11.2`                  |   ★★☆☆☆    |  1   |   3    |   형욱   |
+| `F11.9`  |                                | Step 3: Info page                           | `B3.3`                   |   ★☆☆☆☆    |  1   |   3    |   형욱   |
+| `F11.10` |                                | Prev / next buttons                         |                          |   ★☆☆☆☆    |  1   |   3    |   형욱   |
+| `F12.1`  | **User Profile Page**          | Basic info area, bio area                   | `B1.4`                   |   ★★☆☆☆    |  1   |   4    |   정윤   |
+| `F12.2`  |                                | Cover area                                  | `F4.1, B3.3`             |   ★★☆☆☆    |  1   |   4    |   정윤   |
+| `F12.3`  |                                | name, bio editing                           | `F12.1`                  |   ★★☆☆☆    |  1   |   4    |   정윤   |
+| `F12.4`  |                                | Profile photo editing                       | `F12.1`                  |   ★★★☆☆    |  1   |   4    |   정윤   |
 
 <br/>
 
-### 3.3. Risks associated with this plan and Plan B
+### 3.3. Associated Risks / Plan B
 
 The risk of this plan is to implement audio editing feature and machine learning feature.
 
@@ -620,16 +1141,21 @@ And the machine learning function, song recommendation feature, is planned in sp
 ---
 
 ## 4. Testing Plan
+
 ### Unit Tests
+
 The subject of unit testing would be every component and module. In each sprint, we would test implemented modules with React: Jest, Enzyme / Django : Python unit test. We expect code coverage to be over 90%.
 
 ### Functional Tests
-The subject of functional testing would be every API. We will use React: Jest, Enzyme / Django : Python unit test. In sprint 3,4 we would test RESTful API. 
+
+The subject of functional testing would be every API. We will use React: Jest, Enzyme / Django : Python unit test. In sprint 3,4 we would test RESTful API.
 
 ### Acceptance & Integration Tests
-We would use Cucumber for acceptance testing and Travis CI for integration testing. We will run acceptance test and integration test in sprint 4. 
 
+We would use Cucumber for acceptance testing and Travis CI for integration testing. We will run acceptance test and integration test in sprint 4.
 
 ## Document Revision History
+
 - `Rev. 1.0 2021-10-28` - initial version
 - `Rev. 1.1 2021-11-13` - modified in Sprint 3
+- `Rev. 1.2 2021-11-27` - modified in Sprint 4
