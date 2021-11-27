@@ -88,8 +88,6 @@
   - Play control buttons should work.
   - The like button should work.
 
-**_In Sprint 3, a dummy recommendation list will be used. There will be no recommendation algorithm._**
-
 ### **Main Page**
 
 **Search Music (Sprint 5)**
@@ -282,7 +280,7 @@
 - Acceptance test :
   - The cover page should be removed along with its comment, tag, likes, etc.
 
-### **Profile Page (Sprint 4)**
+### **Profile Page (Sprint 4, 5)**
 
 - Cover list
   - list all covers that the `User` made
