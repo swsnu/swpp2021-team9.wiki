@@ -70,6 +70,7 @@ were implemented in sprint 4.
 are done in a separate branch, but since backend user views are not implemented yet(see below), it is not merged into the main branch.
 
 * Testing
+
 **Overall coverage metric**
 
 ![image](https://user-images.githubusercontent.com/77932817/143673592-777039a6-9a9b-49ef-bfbd-951a1b98dfac.png)
@@ -91,6 +92,8 @@ were not implemented due to some challenges in implementation. These will be imp
 * Cover views
 * Combination views
 are done in a separate branch, but since user views are not implemented yet, it is not merged into the main branch.
+
+* Testing
 
 **Overall coverage metric**
 
