@@ -12,8 +12,8 @@
 ### Header
  - [ ] Sign out function
 ### Signin/Signup Page
- - [ ] SignIn Page
- - [ ] SignUp Page
+ - [x] SignIn Page (*)
+ - [x] SignUp Page (*)
 ### Create Cover Page
  - [x] Combination audio player
  - [ ] Record Audio Syncing
@@ -37,9 +37,9 @@
 ### Initializing
  - [x] Make model
 ### User
- - [ ] `/user/signup/`
- - [ ] `/user/signin/`
- - [ ] `/user/signout/`
+ - [X] `/user/signup/`(*)
+ - [X] `/user/signin/`(*)
+ - [X] `/user/signout/`(*)
  - [ ] `/user/info/<id:int>/`
 ### Instrument
  - [x] `/instrument/`
@@ -145,9 +145,6 @@ These decisions had to be made as backend was initialized, to minimize the refac
 
 |#|Model|API|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-:|:-:|:-:|:-:|
-|`B1.1`|**User**|`/user/signup/`|★★☆☆☆|2|5|정윤|
-|`B1.2`||`/user/signin/`|★☆☆☆☆|1|5|정윤|
-|`B1.3`||`/user/signout/`|★☆☆☆☆|1|5|정윤|
 |`B1.4`||`/user/info/<id:int>/`|★☆☆☆☆|1|5|정윤|
 |`B5.1`|**Song**|`/song/`|★★☆☆☆|2|5|형욱|
 |`B5.2`||`/song/main/` ***Needs song recommendation**|★★★★☆|4|5|형욱, 종선|
@@ -159,11 +156,8 @@ These decisions had to be made as backend was initialized, to minimize the refac
 |#|Page/Component|Feature|Dependency|Difficulty|Time|Sprint|Assignee|
 |:-:|:-|:-|:-|:-:|:-:|:-:|:-:|
 |`F1.3`||Sign out function|`B1.3`|★☆☆☆☆|2|5|종선|
-|`F6.1`|**Sign Up, Sign In Page**|Input, dummy button||★☆☆☆☆|1|5|정윤|
-|`F6.2`||Connecting backend, authorization|`F6.1, B1.1, B1.2`|★★★☆☆|2|5|정윤|
 |`F11.5`|**Create Cover Page**|Record syncing|`F11.4`|★★★★★|4|5|형욱, 태원|
 |`F11.7`||File upload syncing|`F11.6`|★★★★★|3|5|형욱, 태원|
-|`F12.1`|**User Profile Page**|Basic info area, bio area|`B1.4`|★★☆☆☆|1|5|정윤|
 |`F12.2`||Cover area|`F4.1, B3.3`|★★☆☆☆|1|5|정윤|
 |`F12.3`||name, bio editing|`F12.1`|★★☆☆☆|1|5|정윤|
 |`F12.4`||Profile photo editing|`F12.1`|★★★☆☆|1|5|정윤|
