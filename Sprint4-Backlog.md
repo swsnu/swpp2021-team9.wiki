@@ -71,9 +71,11 @@ are done in a separate branch, but since backend user views are not implemented 
 
 * Testing
 **Overall coverage metric**
+
 ![image](https://user-images.githubusercontent.com/77932817/143673592-777039a6-9a9b-49ef-bfbd-951a1b98dfac.png)
 
 **Lowest coverage**
+
 ![image](https://user-images.githubusercontent.com/77932817/143673599-b6e9eac0-602b-48b4-bb19-207851c7f7ce.png)
 
 The waveform function in CoverPage is currently being revised and new library is being searched, so the test code has not been implemented yet.
@@ -91,9 +93,11 @@ were not implemented due to some challenges in implementation. These will be imp
 are done in a separate branch, but since user views are not implemented yet, it is not merged into the main branch.
 
 **Overall coverage metric**
+
 ![image](https://user-images.githubusercontent.com/77932817/143673791-7f2b18cc-0c13-4bbc-9d31-c8e81ee3ec84.png)
 
 **Lowest coverage**
+
 ![image](https://user-images.githubusercontent.com/77932817/143673817-43721996-38d0-46a7-9258-9c318eac3e6a.png)
 
 These files are basic files that were added while setting the project. Either the test codes for these files will be implemented in sprint 5, or they will be ignored from tests.
