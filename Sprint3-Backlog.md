@@ -76,6 +76,7 @@ When implementing the part to record music and check recorded sounds using the w
 |`B3.1`|**Cover**|`/cover/<songid:int>/`|★★☆☆☆|1|4|태원|
 |`B3.2`||`/cover/<songid:int>/<instrumentid:int>/`|★★☆☆☆|2|4|태원|
 |`B3.3`||`/cover/info/<id:int>/`|★★★☆☆|2|4|종선|
+|`B3.4`||`/cover/like/<id:int>/`|★☆☆☆☆|1|4|태원|
 |`B4.1`|**Combination**|`/combination/<songid:int>/`|★★☆☆☆|2|4|태원|
 |`B4.2`||`/combination/info/<id:int>/`|★☆☆☆☆|1|4|태원|
 |`B5.1`|**Song**|`/song/`|★★☆☆☆|2|4|형욱|
