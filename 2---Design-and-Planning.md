@@ -1065,6 +1065,7 @@ There are no hard dependencies among backend APIs, but every API should be made 
 | `B3.4` |                  | `/cover/like/<id:int>/`                       |   ★☆☆☆☆    |  1   |   4    |    태원    |
 | `B4.1` | **Combination**  | `/combination/<songid:int>/`                  |   ★★☆☆☆    |  2   |   4    |    태원    |
 | `B4.2` |                  | `/combination/info/<id:int>/`                 |   ★☆☆☆☆    |  1   |   4    |    태원    |
+| `B4.3` |                  | `/combination/like/<id:int>/`                 |   ★☆☆☆☆    |  1   |   4    |    태원    |
 | `B5.1` | **Song**         | `/song/`                                      |   ★★☆☆☆    |  2   |   4    |    형욱    |
 | `B5.2` |                  | `/song/main/` **\*Needs song recommendation** |   ★★★★☆    |  4   |   4    | 형욱, 종선 |
 | `B5.3` |                  | `/song/search/?q=<key:str>/`                  |   ★★☆☆☆    |  2   |   4    |    형욱    |
