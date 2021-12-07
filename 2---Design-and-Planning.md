@@ -574,7 +574,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": false
+>   "isLiked": false
 > }
 > ```
 >
@@ -582,7 +582,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": true
+>   "isLiked": true
 > }
 > ```
 >
@@ -590,7 +590,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": true
+>   "isLiked": true
 > }
 > ```
 
@@ -666,7 +666,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": false
+>   "isLiked": false
 > }
 > ```
 >
@@ -674,7 +674,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": true
+>   "isLiked": true
 > }
 > ```
 >
@@ -682,7 +682,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >
 > ```json
 > {
->   "isLike": true
+>   "isLiked": true
 > }
 > ```
 
