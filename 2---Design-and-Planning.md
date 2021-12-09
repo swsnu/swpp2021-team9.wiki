@@ -422,7 +422,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >     "description": "Some jazzy bass",
 >     "user": {...},
 >     "song": {...},
->     "instrument": 3,
+>     "instrument": { "id": 3, "name": "Guitar" },
 >     "tags": ["funky"],
 >     "views": 75114619,
 >     "combination_id": 91162842
@@ -434,7 +434,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >     "description": "thick guitar cover",
 >     "user": {...},
 >     "song": {...},
->     "instrument": 1,
+>     "instrument": { "id": 1, "name": "Vocal" },
 >     "tags": ["cool", "massive"],
 >     "views": 12936493,
 >     "combination_id": 31474537
@@ -465,7 +465,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >   "description": "cool guitars",
 >   "user": {...},
 >   "song": {...},
->   "instrument": 1,
+>   "instrument": { "id": 1, "name": "Vocal" },
 >   "tags": ["cool", "cute"],
 >   "combination_id": 11298229
 > }
@@ -490,7 +490,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >     "description": "thick guitar cover",
 >     "user": {...},
 >     "song": {...},
->     "instrument": 1,
+>     "instrument": { "id": 1, "name": "Vocal" },
 >     "tags": ["cool", "massive"],
 >     "views": 12936493,
 >     "combination_id": 31474537
@@ -516,7 +516,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >   "description": "Some jazzy bass",
 >   "user": {...},
 >   "song": {...},
->   "instrument": 3,
+>   "instrument": { "id": 3, "name": "Guitar" },
 >   "tags": ["funky"],
 >   "views": 75114619,
 >   "combination_id": 91162842
@@ -543,7 +543,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 >   "description": "Very very cool",
 >   "user": {...},
 >   "song": {...},
->   "instrument": 3,
+>   "instrument": { "id": 3, "name": "Guitar" },
 >   "tags": ["cool", "lit"],
 >   "views": 75114619,
 >   "combination_id": 91162842
