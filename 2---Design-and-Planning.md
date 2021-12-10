@@ -328,7 +328,7 @@ The controller will receive HTTP requests from the view(frontend) by the user, a
 > }
 > ```
 >
-> Request (`PUT`)
+> Request (`POST`)
 >
 > ```json
 > {
@@ -1160,3 +1160,4 @@ We would use Cucumber for acceptance testing and Travis CI for integration testi
 - `Rev. 1.0 2021-10-28` - initial version
 - `Rev. 1.1 2021-11-13` - modified in Sprint 3
 - `Rev. 1.2 2021-11-27` - modified in Sprint 4
+- `Rev. 1.21 2021-11-10` - modified in issue #76
