@@ -105,6 +105,6 @@ In the long term, the look & feel of each 'MetaBand' may be changed. Having each
 
 ### 4.2 Backend
 
-(TODO) ... could not be implemented until Sprint 5. This will be implemented until the poster session and added to the report.
+ML recommendation for main page could not be implemented until Sprint 5. This will be implemented until the poster session and added to the report.
 
 In the long term, Search-related libraries or Machine Learning could be implemented into the search function.
