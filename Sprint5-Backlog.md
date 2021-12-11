@@ -60,11 +60,12 @@ Regarding profile page, users can now upload and edit their profile image using 
 
 **Overall coverage metric**
 
-TODO
+![image](https://user-images.githubusercontent.com/77932817/145669026-bd2b734a-346b-4685-b290-0bcb6be87a30.png)
+
 
 **Lowest coverage**
 
-<img width="781" alt="스크린샷 2021-12-11 오전 12 26 04" src="https://user-images.githubusercontent.com/69342392/145598949-3282246c-9820-4f52-8425-25f4d1128a28.png">
+![image](https://user-images.githubusercontent.com/69342392/145598949-3282246c-9820-4f52-8425-25f4d1128a28.png)
 
 The file with the lowest coverage is `AudioEditor.ts`. It is responsible for converting and manipulating audio files using the Web Audio API. However, in the case of `Web Audio Api`, jsdom and jest did not support `AudioContext`, and unit tests are also conducted using a real web browser environment called `Karma` instead of `jest`. Therefore, we decided that it was difficult to conduct unit testing within project deadline, so we conducted only a certain part of the testing.
 
@@ -79,11 +80,13 @@ The `/song/main/` url which was originally used to recommended songs in MainPage
 
 **Overall coverage metric**
 
-TODO
+![image](https://user-images.githubusercontent.com/77932817/145669047-bc2f47b3-157b-453c-88bd-750023d9ae16.png)
 
 **Lowest coverage**
 
-TODO
+![image](https://user-images.githubusercontent.com/77932817/145669057-77781d2e-59e4-4154-bed5-e23499388083.png)
+
+Same as in Sprint 4; Since these files were made from initial settings, we chose to ignore them for the current sprint.
 
 #### Design and Planning
 * HTTP Data Format
