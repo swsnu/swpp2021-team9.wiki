@@ -56,7 +56,7 @@ Design details were implemented, such as the CD images in MainPage rotating when
 
 A new & better library was implemented in CreateCoverPage that provides cut & merging service.
 
-Profile image editing functions were implemented in ProfilePage.
+Regarding profile page, users can now upload and edit their profile image using image crop tool. Also, they can edit or register their bio, username and instruments they can play. Also you can see the users that you follow on your profile page. (For now, we have restricted the number of users to 3 users.)
 
 **Overall coverage metric**
 
@@ -91,13 +91,13 @@ was changed to apply the changes made in API, including the `/song/main/` url's 
 
 ## 3. Sprint 5 Challenge
 
-TODO
+To post cropped profile image, the format should be in Blob format. First time using react-image-crop, canvas.toBlob had to be implemented to suit the required format.
 
 ## 4. Future Plans
 ### 4.1 Frontend
 
 Like and View-counting functions could not be implemented until Sprint 5. These will be implemented until the poster session and added to the report.
-
+Profile Page design would be improved to be more user-friendly.
 In the long term, the look & feel of each 'MetaBand' may be changed. Having each player's 'character' profiles appear together as if they're an actual band may suit the name more.
 
 ### 4.2 Backend
