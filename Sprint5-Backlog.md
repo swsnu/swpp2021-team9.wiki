@@ -81,7 +81,7 @@ TODO
 
 <img width="781" alt="스크린샷 2021-12-11 오전 12 26 04" src="https://user-images.githubusercontent.com/69342392/145598949-3282246c-9820-4f52-8425-25f4d1128a28.png">
 
-The file with the lowest coverage is AudioEditor.ts. It is responsible for converting and manipulating audio files using the Web Audio API. However, in the case of Web Audio Api, jsdom and jest did not support AudioContext, and unit tests are also conducted using a real web browser environment called Karma instead of jest. Therefore, we decided that it was difficult to conduct unit testing within a fixed period at the moment, so we conducted only a certain part of the testing.
+The file with the lowest coverage is `AudioEditor.ts`. It is responsible for converting and manipulating audio files using the Web Audio API. However, in the case of Web Audio Api, jsdom and jest did not support AudioContext, and unit tests are also conducted using a real web browser environment called Karma instead of jest. Therefore, we decided that it was difficult to conduct unit testing within a fixed period at the moment, so we conducted only a certain part of the testing.
 
 
 
